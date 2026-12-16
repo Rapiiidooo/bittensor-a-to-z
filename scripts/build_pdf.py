@@ -139,11 +139,11 @@ def board() -> str:
     for x, y in places:
         cx, cy = 4 + 8 * x, 4 + 8 * y
         if (x, y) == best:
-            dots.append(f'<circle cx="{cx}" cy="{cy}" r="7.6" fill="#ffffff" opacity=".14"/><circle cx="{cx}" cy="{cy}" r="5" fill="#ffffff" opacity=".28"/><circle cx="{cx}" cy="{cy}" r="2.7" fill="#ffffff"/>')
+            dots.append(f'<circle cx="{cx}" cy="{cy}" r="7.6" fill="#f0581c" opacity=".13"/><circle cx="{cx}" cy="{cy}" r="5" fill="#f0581c" opacity=".25"/><circle cx="{cx}" cy="{cy}" r="2.7" fill="#f0581c"/>')
         elif (x, y) in paid:
-            dots.append(f'<circle cx="{cx}" cy="{cy}" r="{chance.uniform(1.35, 1.9):.2f}" fill="#ffd9c4" opacity="{chance.uniform(.72, 1):.2f}"/>')
+            dots.append(f'<circle cx="{cx}" cy="{cy}" r="{chance.uniform(1.35, 1.9):.2f}" fill="#f1eee8" opacity="{chance.uniform(.72, 1):.2f}"/>')
         else:
-            dots.append(f'<circle cx="{cx}" cy="{cy}" r="1.05" fill="#ffc7a8" opacity="{chance.uniform(.26, .42):.2f}"/>')
+            dots.append(f'<circle cx="{cx}" cy="{cy}" r="1.05" fill="#8c8983" opacity="{chance.uniform(.26, .42):.2f}"/>')
     return f'<svg class="board" viewBox="0 0 128 128" aria-hidden="true">{"".join(dots)}</svg>'
 
 
