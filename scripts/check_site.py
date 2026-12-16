@@ -69,7 +69,7 @@ def check_page(page: Page, problems: list[str]) -> None:
         problems.append(f"{slug}: {note_items} notes shown, {notes} expected")
     if back_links < notes:
         problems.append(f"{slug}: {back_links} links back from notes, {notes} expected")
-    if "[^" in article:
+    if "[^" in re.sub(r"<pre.*?</pre>", "", article, flags=re.S):
         problems.append(f"{slug}: a raw [^ is left in the page")
 
     tables = article.count("<table")

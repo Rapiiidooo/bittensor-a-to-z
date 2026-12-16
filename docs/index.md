@@ -25,8 +25,15 @@ book/book.json and the About page. The words outside them are the site's own. --
 
 [Read online](%%first_chapter%%){ .md-button .md-button--primary }
 [Download the PDF](%%pdf%%){ .md-button }
+[Contribute](contribute.md){ .md-button }
 
 </div>
+</div>
+
+<div class="book-open" markdown>
+
+**This is an open book.** Anyone can correct it or improve it, from a typo to a missing chapter. It is in open review before its public launch, and everyone whose change is accepted can be named in it. [How to contribute](contribute.md)
+
 </div>
 
 <div class="book-disclosure" markdown>

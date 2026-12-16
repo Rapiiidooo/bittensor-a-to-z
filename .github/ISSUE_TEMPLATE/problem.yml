@@ -1,0 +1,28 @@
+name: Report a problem
+description: Something in the book is wrong, unclear, out of date or missing. You don't need to have the replacement text.
+labels: [problem]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Page
+      description: The chapter or appendix.
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is the problem?
+      description: Quote the sentence if you can.
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: What should it say, and where can we check it?
+      description: Optional. A link to the chain, the code, the documentation or a published statement helps most.
+  - type: input
+    id: interest
+    attributes:
+      label: Is it about your own subnet, company or investment?
+      description: Optional. That's fine, we just need to know.

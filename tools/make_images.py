@@ -71,14 +71,14 @@ def card():
 
     logo(card, (left, 72), 44)
 
-    tracked(draw, (left, 186), "EDITION 1 · DECEMBER 2026", font(MONO, 20), ORANGE, 0.08)
+    tracked(draw, (left, 186), "EDITION 1 · OPEN REVIEW", font(MONO, 20), ORANGE, 0.08)
     title = font(SANS_SEMIBOLD, 76)
     tracked(draw, (left, 222), "Bittensor from", title, INK, -0.03)
     tracked(draw, (left, 310), "A to Z", title, INK, -0.03)
     subtitle = font(SANS, 30)
     draw.text((left, 428), "A book for readers who know nothing", font=subtitle, fill=GREY)
     draw.text((left, 470), "about Bittensor, and nothing about crypto", font=subtitle, fill=GREY)
-    draw.text((left, 540), "Free to read online, or as a PDF", font=font(SANS, 24), fill=GREY)
+    draw.text((left, 540), "Free to read. Open for anyone to improve.", font=font(SANS, 24), fill=GREY)
 
     cover = Image.open(ASSETS / "cover.png").convert("RGBA")
     height = 486

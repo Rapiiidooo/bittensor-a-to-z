@@ -35,8 +35,12 @@ class Page:
 
     @property
     def body(self) -> str:
-        """The text without its source notes."""
-        return NOTE_DEFINITION.sub("", self.text).strip()
+        """The text without its source notes. An example inside a ``` block stays."""
+        out, end = [], 0
+        for block in FENCE.finditer(self.text):
+            out += [NOTE_DEFINITION.sub("", self.text[end:block.start()]), block.group(0)]
+            end = block.end()
+        return "".join(out + [NOTE_DEFINITION.sub("", self.text[end:])]).strip()
 
 
 BOOK = json.loads((ROOT / "book" / "book.json").read_text(encoding="utf-8"))
