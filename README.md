@@ -36,7 +36,7 @@ People and AI agents wrote this book together, and yours is welcome to read it a
 
 **Before you start**
 
-- [Preface: No CV needed](docs/preface.md)
+- [Preface](docs/preface.md)
 - [Who this book is for](docs/who-this-book-is-for.md)
 - [About this book](docs/about.md)
 - [Contribute to this book](docs/contribute.md)

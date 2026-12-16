@@ -164,7 +164,7 @@ def document(body: str, contents: list, rules: str, pages: dict) -> str:
     edition, _, date = BOOK["edition"].rpartition(", ")
     return (f'<!doctype html><html lang="en"><head><meta charset="utf-8"><base href="{STYLE.as_uri()}/"><title>{esc(BOOK["title"])}</title>'
             f'<link rel="stylesheet" href="book.css"><style>{rules}</style></head><body>'
-            f'<section class="cover"><div class="kicker">{esc(BOOK["series"])}</div><h1>{esc(BOOK["title"]).replace("Best Mind", "Best<br>Mind")}</h1>'
+            f'<section class="cover"><h1>{esc(BOOK["title"]).replace("Best Mind", "Best<br>Mind")}</h1>'
             f'<div class="subtitle">{esc(BOOK["subtitle"])}</div>{board()}'
             f'<div class="meta"><span>{esc(BOOK["publisher"])}</span><span>{esc(edition)}</span></div></section>'
             f'{imprint()}<nav class="contents"><h2>Contents</h2><ol>{items}</ol></nav>{body}</body></html>')

@@ -11,11 +11,11 @@ book/book.json. The words outside them are the site's own. -->
 
 <div class="lp-hero">
 <div class="lp-hero__text">
-<p class="lp-label">%%series%% · a free, open book</p>
+<p class="lp-label">A free, open book</p>
 <h1>May the Best Mind Win</h1>
 <p class="lp-subtitle">%%subtitle%%</p>
-<p>Right now, strangers all over the world are competing to train AI models, design chips and search for new drugs. Nobody hired them. A network called Bittensor scores their work and pays for the best of it, with money it creates itself.</p>
-<p>This book explains how it works, who wins, who cheats, and why it could change who gets to build AI. You don't need to know anything about crypto.</p>
+<p>Right now, strangers all over the world are competing to train AI models, design chips and search for new drugs. Nobody hired them. A network called Bittensor scores their work and pays for the best of it. In 2026 alone, it has paid the people who take part more than half a billion dollars, in its own tokens.</p>
+<p>This book explains how it works, and why it could fundamentally change who gets to build and own AI.</p>
 <p class="lp-buttons"><a class="md-button md-button--primary" href="preface/">Start reading</a> <a class="md-button" href="%%pdf%%">Download the PDF</a></p>
 <p class="lp-small">The preface takes 6 minutes. Most chapters take about 5. Free, no&nbsp;sign&#8209;up.</p>
 </div>
@@ -25,7 +25,7 @@ book/book.json. The words outside them are the site's own. -->
 <div class="lp-facts">
 <a href="preface/#fn:issued-2026"><strong>$755 million</strong> in new tokens, created in 2026 to pay the people who take part</a>
 <a href="preface/#fn:ts-subnets"><strong>128</strong> competitions open at once in November 2026, for anyone, anywhere</a>
-<a href="preface/#fn:covenant-72b"><strong>70+ strangers</strong> trained one large AI model together, over the internet, in 2026</a>
+<a href="preface/#fn:covenant-72b"><strong>70+ strangers</strong> trained one AI model together over the internet, with 72 billion parameters</a>
 </div>
 
 <h2>Which one are you?</h2>

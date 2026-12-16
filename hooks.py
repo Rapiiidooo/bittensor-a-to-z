@@ -100,7 +100,6 @@ def contents() -> str:
 def on_page_markdown(markdown, page, config, files):
     if page.file.src_uri == "index.md":
         slots = {
-            "%%series%%": BOOK["series"],
             "%%subtitle%%": BOOK["subtitle"],
             "%%edition%%": f"{BOOK['edition']}. Facts as of {BOOK['facts_as_of']}.",
             "%%pdf%%": f"assets/{config['extra']['pdf']}",

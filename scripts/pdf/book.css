@@ -30,10 +30,9 @@ li::marker { color: var(--blue); font-weight: 600; }
 
 /* Cover, title page and Part openers fill the page. */
 .cover, .part { page: bare; box-sizing: border-box; height: 240mm; color: #fff; background: linear-gradient(160deg, #0f2a3d 0%, #1f5f8b 100%); display: flex; flex-direction: column; break-after: page; }
-.cover { padding: 17mm 20mm 12mm; background: linear-gradient(165deg, #081a28 0%, #0f2f47 55%, #17496d 100%); }
-.cover .kicker { font: 500 8.6pt/1 "Sans", sans-serif; letter-spacing: .15em; text-transform: uppercase; color: #a9cbe2; }
-.cover h1 { font: 700 43pt/1.0 "Sans", sans-serif; letter-spacing: -.035em; margin: 7mm 0 5mm; }
-.cover .subtitle { font-size: 15.5pt; line-height: 1.32; color: #dcebf5; }
+.cover { padding: 19mm 20mm 12mm; background: linear-gradient(165deg, #081a28 0%, #0f2f47 55%, #17496d 100%); }
+.cover h1 { font: 700 47pt/1.0 "Sans", sans-serif; letter-spacing: -.037em; margin: 0 0 5.5mm; }
+.cover .subtitle { font-size: 16pt; line-height: 1.32; color: #dcebf5; }
 .cover .board { width: 130mm; height: 130mm; margin: auto 0 5mm; display: block; }
 .cover .meta { display: flex; justify-content: space-between; font: 500 9pt/1 "Sans", sans-serif; color: #c7dcea; }
 

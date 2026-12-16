@@ -3,7 +3,7 @@ site_name: May the Best Mind Win
 # robots.txt all come from it. To move to book.taogalaxy.com, change it here
 # and set the custom domain in the repository's Pages settings.
 site_url: https://tao-galaxy.github.io/bittensor-a-to-z/
-site_description: "Strangers all over the world are competing to build AI. Nobody hired them. How Bittensor works, who wins, who cheats, and why it could change who gets to build AI. A free, open book for readers who know nothing about crypto."
+site_description: "Strangers all over the world are competing to build AI. Nobody hired them. How Bittensor works, and why it could fundamentally change who gets to build and own AI. A free, open book."
 site_author: taogalaxy
 copyright: >-
   May the Best Mind Win · Edition 1, open review, December 2026 · Facts as of 16–18 November 2026 ·
