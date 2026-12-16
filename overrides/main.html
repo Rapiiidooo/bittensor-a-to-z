@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 
-{#- Page titles: "Chapter 11. Who sets the rules · Bittensor from A to Z". -#}
+{#- Page titles: "Chapter 11. Who sets the rules · May the Best Mind Win". -#}
 {% block htmltitle %}
   {% if page.is_homepage %}
     <title>{{ config.site_name }} · Edition 1</title>
@@ -35,7 +35,7 @@
   <meta property="og:image" content="{{ share_image }}">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Bittensor from A to Z, Edition 1, published by taogalaxy">
+  <meta property="og:image:alt" content="May the Best Mind Win, Edition 1, published by taogalaxy">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="{{ share_title | e }}">
   <meta name="twitter:description" content="{{ share_description | e }}">
@@ -45,7 +45,7 @@
       "@context": "https://schema.org",
       "@type": "Book",
       "name": config.site_name,
-      "alternativeHeadline": "A book for readers who know nothing about Bittensor, and nothing about crypto",
+      "alternativeHeadline": "Bittensor, and the race to build AI in the open",
       "bookEdition": "1",
       "datePublished": "2026-12",
       "inLanguage": "en",
@@ -58,12 +58,11 @@
   {% endif %}
 {% endblock %}
 
-{#- A thin bar above the header on every page: who publishes the book, with a
-    link to taogalaxy.com. No product banner: the About page says the book
-    does not mention taogalaxy's products. -#}
+{#- A thin bar above the header on every page: the book is open. Who publishes
+    it, and their interest, is at the foot of the landing page, in the licence
+    line of every page and on the About page. -#}
 {% block announce %}
-  Published by <a href="https://taogalaxy.com">taogalaxy</a><span class="book-banner-more">, which builds software for investors in Bittensor subnet tokens</span>.
-  <strong>An open book:</strong> <a href="{{ 'contribute/' | url }}">anyone can improve it</a>.
+  <strong>An open book, in review before its launch.</strong> Found a mistake? <a href="{{ 'contribute/' | url }}">Fix it</a>.
 {% endblock %}
 
 {#- Above each page's title, in orange, the part of the book it belongs to,

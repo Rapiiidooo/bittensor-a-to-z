@@ -2,8 +2,8 @@
 
 - The menu: About, each Part with its chapters, then the Appendices, in the
   order of book.json. Nothing about the order is written in mkdocs.yml.
-- The landing page (docs/index.md): its %%...%% slots are filled from the
-  book.json and the About page, so a new edition updates them with no edit.
+- The landing page (docs/index.md): its %%...%% slots are filled from
+  book.json, so a new edition updates them with no edit.
 - Each page's description for search engines and shared links: its "What you
   will learn" line, or its first paragraph when it has none (About, appendices).
 - Tables with long text: each cell is given its column's name, so that on a
@@ -86,30 +86,23 @@ def description_of(markdown: str) -> str:
 
 
 def contents() -> str:
-    title = {page.slug: page.title for page in PAGES}
-    lines = ["## Contents", ""]
+    """Each Part with one line on what it answers, and its chapters."""
+    title = {page.slug: html.escape(page.title) for page in PAGES}
+    blocks = []
     for part in BOOK["parts"]:
-        if part["title"]:
-            lines += ["", f"### {part['title']}", ""]
-            if part.get("intro"):
-                lines += [part["intro"], ""]
-        lines += [f"- [{title[slug]}]({slug}.md)" for slug in part["pages"]]
-    return "\n".join(lines)
-
-
-def about_paragraph() -> str:
-    about = next(page for page in PAGES if page.slug == "about")
-    return without_bold_label(first_paragraph(about.text))
+        links = "".join(f'<li><a href="{slug}/">{title[slug]}</a></li>' for slug in part["pages"])
+        name = html.escape(part["title"] or "Before you start")
+        line = html.escape(part.get("line", "Why this book exists, who it is for, and how to take part."))
+        blocks.append(f'<section><h3>{name}</h3><p>{line}</p><ul>{links}</ul></section>')
+    return '<div class="lp-contents">' + "".join(blocks) + "</div>"
 
 
 def on_page_markdown(markdown, page, config, files):
     if page.file.src_uri == "index.md":
-        first_chapter = next(page for page in PAGES if page.part)
         slots = {
+            "%%series%%": BOOK["series"],
             "%%subtitle%%": BOOK["subtitle"],
             "%%edition%%": f"{BOOK['edition']}. Facts as of {BOOK['facts_as_of']}.",
-            "%%about%%": about_paragraph(),
-            "%%first_chapter%%": f"{first_chapter.slug}.md",
             "%%pdf%%": f"assets/{config['extra']['pdf']}",
             "%%contents%%": contents(),
         }
@@ -149,7 +142,7 @@ def stackable(match):
 
 # Under each page's title. "Copy for your AI" needs the script in main.html;
 # without it, the link opens the same plain text.
-ASK = "Read {url}index.md, a page of the open book Bittensor from A to Z. The map of the whole book is {site}llms.txt. Then help me understand it, starting by asking what I want to know."
+ASK = "Read {url}index.md, a page of the open book May the Best Mind Win. The map of the whole book is {site}llms.txt. Then help me understand it, starting by asking what I want to know."
 AGENT_LINE = (
     '<p class="book-agent">With your AI: <a class="book-copy" href="index.md">Copy this page</a> · '
     '<a href="https://claude.ai/new?q={ask}">Ask Claude</a> · <a href="https://chatgpt.com/?q={ask}">Ask ChatGPT</a> · '

@@ -1,8 +1,8 @@
-# Bittensor from A to Z
+# May the Best Mind Win
 
-**A free, open book that explains Bittensor from zero, to readers who know nothing about it and nothing about crypto.**
+**Bittensor, and the race to build AI in the open.** A free, open book that explains Bittensor from zero, to readers who know nothing about it and nothing about crypto.
 
-**[Read it online](https://tao-galaxy.github.io/bittensor-a-to-z/)** · [Download the PDF](docs/assets/Bittensor-A-to-Z-Edition-1.pdf) · **[Contribute](CONTRIBUTING.md)**
+**[Read it online](https://tao-galaxy.github.io/bittensor-a-to-z/)** · [Download the PDF](docs/assets/May-the-Best-Mind-Win-Edition-1.pdf) · **[Contribute](CONTRIBUTING.md)**
 
 > **Status: Edition 1, in open review.** We are looking for people who know a part of Bittensor well to read the chapter about it and correct it, before the public launch. Everyone whose change is accepted can be named in the book.
 

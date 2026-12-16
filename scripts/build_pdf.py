@@ -129,10 +129,28 @@ def to_html() -> tuple[str, list, str]:
     return "".join(sections), contents, "\n".join(rules)
 
 
+def board() -> str:
+    """The cover's drawing: 256 dots, the places in most subnets. A few shine, for those the network pays; one is the best."""
+    import random
+    chance, dots = random.Random(256), []
+    places = [(x, y) for y in range(16) for x in range(16)]
+    best = (11, 5)
+    paid = set(chance.sample([place for place in places if abs(place[0] - best[0]) + abs(place[1] - best[1]) > 3], 22))
+    for x, y in places:
+        cx, cy = 4 + 8 * x, 4 + 8 * y
+        if (x, y) == best:
+            dots.append(f'<circle cx="{cx}" cy="{cy}" r="7.6" fill="#ff7a2f" opacity=".13"/><circle cx="{cx}" cy="{cy}" r="5" fill="#ff7a2f" opacity=".24"/><circle cx="{cx}" cy="{cy}" r="2.7" fill="#ff8a45"/>')
+        elif (x, y) in paid:
+            dots.append(f'<circle cx="{cx}" cy="{cy}" r="{chance.uniform(1.35, 1.9):.2f}" fill="#bfe0f5" opacity="{chance.uniform(.7, 1):.2f}"/>')
+        else:
+            dots.append(f'<circle cx="{cx}" cy="{cy}" r="1.05" fill="#7fa9c6" opacity="{chance.uniform(.28, .46):.2f}"/>')
+    return f'<svg class="board" viewBox="0 0 128 128" aria-hidden="true">{"".join(dots)}</svg>'
+
+
 def imprint() -> str:
     """The page behind the cover: what a copy of the PDF must say when it travels alone."""
     esc = html.escape
-    return (f'<section class="imprint"><p class="name">{esc(BOOK["title"])}</p><p>{esc(BOOK["edition"])}. Facts as of {esc(BOOK["facts_as_of"])}, unless the text gives another date.</p>'
+    return (f'<section class="imprint"><p class="name">{esc(BOOK["title"])}</p><p><em>{esc(BOOK["subtitle"])}</em></p><p>{esc(BOOK["edition"])}. Facts as of {esc(BOOK["facts_as_of"])}, unless the text gives another date.</p>'
             f'<p><strong>This is an open book.</strong> Anyone can correct it or improve it. The latest text, and how to contribute, are at<br><a href="{SITE}">{SITE.removeprefix("https://").rstrip("/")}</a></p>'
             f'<p>Published by {esc(BOOK["publisher"])}, which builds software for investors in Bittensor subnet tokens and whose founders plan to launch a subnet. This book explains a technology and its economy. It is not financial, investment, legal or tax advice.</p>'
             f'<p>© 2026 {esc(BOOK["publisher"])} and contributors. Licensed under <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 (CC BY 4.0)</a>: you may copy, share and adapt this book, including for commercial use, with credit and a link to the original. Quotations from third parties remain the property of their authors.</p>'
@@ -146,9 +164,9 @@ def document(body: str, contents: list, rules: str, pages: dict) -> str:
     edition, _, date = BOOK["edition"].rpartition(", ")
     return (f'<!doctype html><html lang="en"><head><meta charset="utf-8"><base href="{STYLE.as_uri()}/"><title>{esc(BOOK["title"])}</title>'
             f'<link rel="stylesheet" href="book.css"><style>{rules}</style></head><body>'
-            f'<section class="cover"><div class="kicker">{esc(edition)}</div><h1>{esc(BOOK["title"])}</h1>'
-            f'<div class="subtitle">{esc(BOOK["subtitle"])}</div><div class="author">Published by {esc(BOOK["publisher"])}</div>'
-            f'<div class="open">{esc(BOOK["cover_line"])}</div><div class="meta">{esc(date)} · facts as of {esc(BOOK["facts_as_of"])}</div></section>'
+            f'<section class="cover"><div class="kicker">{esc(BOOK["series"])}</div><h1>{esc(BOOK["title"]).replace("Best Mind", "Best<br>Mind")}</h1>'
+            f'<div class="subtitle">{esc(BOOK["subtitle"])}</div>{board()}'
+            f'<div class="meta"><span>{esc(BOOK["publisher"])}</span><span>{esc(edition)}</span></div></section>'
             f'{imprint()}<nav class="contents"><h2>Contents</h2><ol>{items}</ol></nav>{body}</body></html>')
 
 

@@ -1,38 +1,45 @@
 /* The PDF's layout: a 170 x 240 mm book. build_pdf.py adds one @page rule per
  * page of the book, for the line at its foot. */
-@font-face { font-family: "Book"; src: url("fonts/SourceSerif4.woff2") format("woff2"); font-weight: 200 900; }
-@font-face { font-family: "Book"; src: url("fonts/SourceSerif4-Italic.woff2") format("woff2"); font-weight: 200 900; font-style: italic; }
-@font-face { font-family: "Sans"; src: url("../../docs/assets/fonts/Geist-Variable.woff2") format("woff2"); font-weight: 100 900; }
-@font-face { font-family: "Sans"; src: url("../../docs/assets/fonts/Geist-Italic-Variable.woff2") format("woff2"); font-weight: 100 900; font-style: italic; }
-@font-face { font-family: "Mono"; src: url("../../docs/assets/fonts/GeistMono-Variable.woff2") format("woff2"); font-weight: 100 900; }
+/* One file per weight: Chrome stores variable fonts in a PDF as drawings (Type 3),
+ * which some readers show fuzzy. */
+@font-face { font-family: "Book"; src: url("fonts/SourceSerif4-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; }
+@font-face { font-family: "Book"; src: url("fonts/SourceSerif4-Semibold.woff2") format("woff2"); font-weight: 600; font-style: normal; }
+@font-face { font-family: "Book"; src: url("fonts/SourceSerif4-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; }
+@font-face { font-family: "Book"; src: url("fonts/SourceSerif4-SemiboldItalic.woff2") format("woff2"); font-weight: 600; font-style: italic; }
+@font-face { font-family: "Display"; src: url("fonts/SourceSerif4-Display.woff2") format("woff2"); font-weight: 600; font-style: normal; }
+@font-face { font-family: "Sans"; src: url("fonts/Geist-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; }
+@font-face { font-family: "Sans"; src: url("fonts/Geist-Medium.woff2") format("woff2"); font-weight: 500; font-style: normal; }
+@font-face { font-family: "Sans"; src: url("fonts/Geist-Semibold.woff2") format("woff2"); font-weight: 600; font-style: normal; }
+@font-face { font-family: "Sans"; src: url("fonts/Geist-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; }
+@font-face { font-family: "Sans"; src: url("fonts/Geist-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; }
+@font-face { font-family: "Mono"; src: url("fonts/GeistMono-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; }
 @font-face { font-family: "Arrows"; src: url("../../docs/assets/fonts/DejaVuSansMono-arrows.woff") format("woff"); unicode-range: U+2190-21FF, U+2500-25FF; }
 
 :root { --ink: #1b1e23; --muted: #626a75; --rule: #d7dce2; --blue: #1f5f8b; --deep: #0f2a3d; --tint: #f2f6f9; --warm: #b4530a; --warm-tint: #fcf5ee; }
 @page { size: 170mm 240mm; margin: 20mm 20mm 21mm; }
 @page bare { margin: 0; @bottom-left { content: none; } @bottom-right { content: none; } }
 
-html { font-family: "Book", Georgia, serif; font-size: 10.4pt; line-height: 1.5; color: var(--ink); font-optical-sizing: auto; font-variant-numeric: lining-nums; }
+html { font-family: "Book", Georgia, serif; font-size: 10.4pt; line-height: 1.5; color: var(--ink); font-variant-numeric: lining-nums; }
 body { margin: 0; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 a { color: var(--blue); text-decoration: none; }
 p { margin: 0 0 .72em; orphans: 2; widows: 2; }
-strong { font-weight: 650; }
+strong { font-weight: 600; }
 ul, ol { margin: 0 0 .8em; padding-left: 1.35em; }
 li { margin: .28em 0; orphans: 2; widows: 2; }
 li::marker { color: var(--blue); font-weight: 600; }
 
 /* Cover, title page and Part openers fill the page. */
 .cover, .part { page: bare; box-sizing: border-box; height: 240mm; color: #fff; background: linear-gradient(160deg, #0f2a3d 0%, #1f5f8b 100%); display: flex; flex-direction: column; break-after: page; }
-.cover { padding: 56mm 20mm 17mm; }
-.cover .kicker { font: 500 8.4pt/1 "Sans", sans-serif; letter-spacing: .16em; text-transform: uppercase; opacity: .82; }
-.cover h1 { font-weight: 600; font-size: 34pt; line-height: 1.08; letter-spacing: -.012em; margin: 8mm 0 5mm; }
-.cover .subtitle { font-size: 14pt; line-height: 1.4; opacity: .94; max-width: 112mm; }
-.cover .author { margin-top: 15mm; font-size: 12.5pt; }
-.cover .open { margin-top: 1.5mm; font-size: 11pt; opacity: .9; }
-.cover .meta { margin-top: auto; font: 400 8.6pt/1.4 "Sans", sans-serif; opacity: .86; border-top: .6pt solid rgba(255,255,255,.4); padding-top: 4mm; }
+.cover { padding: 17mm 20mm 12mm; background: linear-gradient(165deg, #081a28 0%, #0f2f47 55%, #17496d 100%); }
+.cover .kicker { font: 500 8.6pt/1 "Sans", sans-serif; letter-spacing: .15em; text-transform: uppercase; color: #a9cbe2; }
+.cover h1 { font: 700 43pt/1.0 "Sans", sans-serif; letter-spacing: -.035em; margin: 7mm 0 5mm; }
+.cover .subtitle { font-size: 15.5pt; line-height: 1.32; color: #dcebf5; }
+.cover .board { width: 130mm; height: 130mm; margin: auto 0 5mm; display: block; }
+.cover .meta { display: flex; justify-content: space-between; font: 500 9pt/1 "Sans", sans-serif; color: #c7dcea; }
 
 .part { padding: 46mm 24mm 20mm; }
 .part .number { font: 500 9pt/1 "Sans", sans-serif; letter-spacing: .16em; text-transform: uppercase; opacity: .82; }
-.part h1 { font-weight: 600; font-size: 29pt; line-height: 1.12; letter-spacing: -.01em; margin: 6mm 0 9mm; }
+.part h1 { font-family: "Display", serif; font-weight: 600; font-size: 29pt; line-height: 1.12; letter-spacing: -.01em; margin: 6mm 0 9mm; }
 .part h1::after { content: ""; display: block; width: 18mm; border-top: 1.6pt solid rgba(255,255,255,.75); margin-top: 8mm; }
 .part p { font-size: 11pt; line-height: 1.55; opacity: .95; }
 .part ol { list-style: none; padding: 0; margin: auto 0 0; font: 400 9.2pt/1.5 "Sans", sans-serif; border-top: .6pt solid rgba(255,255,255,.4); padding-top: 4mm; }
@@ -47,7 +54,7 @@ li::marker { color: var(--blue); font-weight: 600; }
 
 /* Contents. */
 .contents { page: contents; break-after: page; }
-.contents h2 { font-weight: 600; font-size: 23pt; line-height: 1.1; letter-spacing: -.01em; margin: 6mm 0 8mm; }
+.contents h2 { font-family: "Display", serif; font-weight: 600; font-size: 23pt; line-height: 1.1; letter-spacing: -.01em; margin: 6mm 0 8mm; }
 .contents ol { list-style: none; margin: 0; padding: 0; }
 .contents li { display: flex; align-items: baseline; margin: .95mm 0; font-size: 9.8pt; line-height: 1.35; break-inside: avoid; }
 .contents li.l1 { font: 600 8.6pt/1.3 "Sans", sans-serif; color: var(--blue); margin: 4.6mm 0 1.2mm; break-after: avoid; }
@@ -59,9 +66,9 @@ li::marker { color: var(--blue); font-weight: 600; }
 .chapter { break-before: page; }
 .chapter > header { padding-top: 13mm; margin-bottom: 8mm; break-after: avoid; break-inside: avoid; }
 .chapter > header .label { font: 600 8.6pt/1 "Sans", sans-serif; letter-spacing: .14em; text-transform: uppercase; color: var(--blue); margin-bottom: 4mm; }
-.chapter > header h2 { font-weight: 600; font-size: 24pt; line-height: 1.12; letter-spacing: -.012em; margin: 0; }
+.chapter > header h2 { font-family: "Display", serif; font-weight: 600; font-size: 24pt; line-height: 1.12; letter-spacing: -.012em; margin: 0; }
 .chapter > header::after { content: ""; display: block; width: 15mm; border-top: 1.6pt solid var(--blue); margin-top: 6mm; }
-h2.inner { font-weight: 600; font-size: 17pt; line-height: 1.2; margin: 1.5em 0 .6em; break-after: avoid; }
+h2.inner { font-family: "Display", serif; font-weight: 600; font-size: 17pt; line-height: 1.2; margin: 1.5em 0 .6em; break-after: avoid; }
 h3 { font: 600 11pt/1.3 "Sans", sans-serif; letter-spacing: -.005em; margin: 1.75em 0 .5em; break-after: avoid; }
 h4 { font: 600 9.6pt/1.3 "Sans", sans-serif; margin: 1.3em 0 .4em; break-after: avoid; }
 .whole { break-inside: avoid; }

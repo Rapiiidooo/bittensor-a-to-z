@@ -1,4 +1,4 @@
-/* Bittensor from A to Z: the site's look, taogalaxy's.
+/* May the Best Mind Win: the site's look, taogalaxy's.
  *
  * Colours and fonts are taogalaxy.com's, read from the landing page's
  * repository (app/globals.css): the page #fafaf8, white cards, ink #111111,
@@ -465,77 +465,282 @@
 }
 
 /* === Landing page ===
- * Centred on wide screens, the cover beside the text. On a phone the
- * theme's own side margins stay. */
+ * For someone who arrives knowing nothing: what it is, why it matters, where
+ * to start. Dates, licence and publisher come last. */
+.md-content__inner:has(.lp-hero) > * {
+  max-width: none;
+}
+
 @media screen and (min-width: 60em) {
-  .md-content__inner:has(.book-hero) {
-    max-width: 46em;
+  .md-content__inner:has(.lp-hero) {
+    max-width: 50em;
     margin-left: auto;
     margin-right: auto;
   }
 }
 
-.md-content__inner:has(.book-hero) > * {
-  max-width: none;
+.md-content__inner:has(.lp-hero) > h1:first-child {
+  display: none;
 }
 
-.book-hero {
-  display: flex;
-  gap: 2rem;
-  align-items: flex-start;
-  margin-bottom: 1.5rem;
+.lp-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+  gap: 2.6rem;
+  align-items: center;
+  margin: 0.6rem 0 2.2rem;
 }
 
-.md-typeset .book-hero > p:first-child {
-  flex: 0 0 13rem;
-  margin: 0;
+.md-typeset .lp-label {
+  font-family: var(--md-code-font-family, monospace);
+  font-size: 0.72em;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--tg-accent);
+  margin: 0 0 0.9em;
 }
 
-.md-typeset .book-hero .book-cover {
-  display: block;
-  width: 100%;
-  height: auto;
-  border: 1px solid var(--tg-border-strong);
-  box-shadow: 0 10px 28px rgba(17, 17, 17, 0.12);
+.md-typeset .lp-hero h1 {
+  font-size: clamp(2.3rem, 5.4vw, 3.3rem);
+  line-height: 1;
+  letter-spacing: -0.04em;
+  font-weight: 650;
+  margin: 0 0 0.32em;
 }
 
-.md-typeset .book-hero__text h1 {
-  margin: 0 0 0.4em;
-}
-
-.md-typeset .book-subtitle {
-  font-size: 1.15em;
-  margin: 0 0 0.6em;
+.md-typeset .lp-subtitle {
+  font-size: 1.3em;
+  line-height: 1.35;
   color: var(--tg-muted);
-}
-
-.md-typeset .book-edition {
-  color: var(--tg-subtle);
   margin: 0 0 1em;
 }
 
-.md-typeset .book-hero__text .md-button {
-  margin: 0.3em 0.5em 0.3em 0;
+.lp-cover img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+  box-shadow: 0 24px 50px rgba(10, 32, 48, 0.28), 0 3px 8px rgba(10, 32, 48, 0.2);
+}
+
+.md-typeset .lp-buttons {
+  margin: 1.3em 0 0.7em;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.md-typeset .lp-small {
+  font-size: 0.82em;
+  color: var(--tg-subtle);
+  margin: 0;
+}
+
+.lp-facts {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.6rem;
+  border-top: 1px solid var(--tg-border-strong);
+  border-bottom: 1px solid var(--tg-border-strong);
+  padding: 1.2rem 0;
+  margin: 0 0 2.6rem;
+}
+
+.md-typeset .lp-facts a {
+  font-size: 0.85em;
+  line-height: 1.45;
+  color: var(--tg-muted);
+  text-decoration: none;
+}
+
+.md-typeset .lp-facts strong {
+  display: block;
+  font-size: 1.75em;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  color: var(--tg-ink);
+  margin-bottom: 0.15em;
+}
+
+.md-typeset .lp-facts a:hover strong {
+  color: var(--tg-accent);
+}
+
+.md-content__inner:has(.lp-hero) h2 {
+  font-size: 1.5em;
+  letter-spacing: -0.02em;
+  margin: 0 0 0.7em;
+}
+
+.lp-cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.9rem;
+  margin: 0 0 2.6rem;
+}
+
+.md-typeset .lp-cards a {
+  display: block;
+  background: var(--tg-surface);
+  border: 1px solid var(--tg-border-strong);
+  border-radius: 10px;
+  padding: 1rem 1.15rem;
+  color: var(--tg-ink);
+  text-decoration: none;
+  transition: border-color 0.2s;
+}
+
+.md-typeset .lp-cards a:hover,
+.md-typeset .lp-cards a:focus-visible {
+  border-color: var(--tg-accent);
+}
+
+.lp-cards strong,
+.lp-cards span {
+  display: block;
+}
+
+.lp-cards span {
+  font-size: 0.88em;
+  line-height: 1.5;
+  color: var(--tg-muted);
+  margin-top: 0.25em;
+}
+
+.md-typeset .lp-extract {
+  width: auto;
+  max-width: none;
+  margin: 0 0 2.6rem;
+  padding: 2.2rem 2.4rem 1.9rem;
+  background: #0e2b41;
+  border-radius: 12px;
+  text-align: left;
+}
+
+.md-typeset .lp-extract blockquote {
+  border: 0;
+  margin: 0;
+  padding: 0;
+  color: #eaf3f9;
+}
+
+.md-typeset .lp-extract p {
+  font-size: 1.12em;
+  line-height: 1.6;
+  margin: 0 0 0.8em;
+}
+
+.md-typeset .lp-extract p:first-child {
+  font-size: 1.55em;
+  line-height: 1.3;
+  letter-spacing: -0.02em;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.md-typeset .lp-extract figcaption {
+  max-width: none;
+  margin: 1em 0 0;
+  font-style: normal;
+  font-size: 0.88em;
+  color: #a9c6da;
+}
+
+.md-typeset .lp-extract figcaption a {
+  color: #ff9a5c;
+}
+
+.lp-review {
+  border: 1px solid var(--tg-border-strong);
+  border-left: 4px solid var(--tg-accent);
+  border-radius: 10px;
+  background: var(--tg-surface);
+  padding: 1.5rem 1.7rem 1.1rem;
+  margin: 0 0 2.6rem;
+}
+
+.lp-contents {
+  columns: 2;
+  column-gap: 2.4rem;
+  margin: 0 0 2.6rem;
+}
+
+.lp-contents section {
+  break-inside: avoid;
+  margin-bottom: 1.5rem;
+}
+
+.md-typeset .lp-contents a {
+  color: var(--tg-ink);
+}
+
+.md-typeset .lp-contents a:hover {
+  color: var(--tg-accent);
+}
+
+.md-typeset .lp-contents h3 {
+  font-size: 1em;
+  margin: 0 0 0.15em;
+}
+
+.md-typeset .lp-contents p {
+  font-size: 0.86em;
+  line-height: 1.5;
+  color: var(--tg-muted);
+  margin: 0 0 0.4em;
+}
+
+.md-typeset .lp-contents ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.md-typeset .lp-contents li {
+  font-size: 0.88em;
+  line-height: 1.45;
+  margin: 0.2em 0 0.2em 0 !important;
+}
+
+.lp-agent {
+  border-top: 1px solid var(--tg-border-strong);
+  padding-top: 1.6rem;
+  margin-bottom: 1.6rem;
 }
 
 .md-typeset .book-disclosure {
-  font-size: 0.85em;
+  font-size: 0.82em;
   color: var(--tg-muted);
   border-top: 1px solid var(--tg-border);
-  border-bottom: 1px solid var(--tg-border);
-  padding: 0.6em 0;
-  margin: 1.5em 0 2em;
+  padding-top: 0.6em;
+  margin: 1.5em 0 1em;
 }
 
-@media screen and (max-width: 44.9375em) {
-  .book-hero {
-    flex-direction: column;
+@media screen and (max-width: 48em) {
+  .lp-hero {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.6rem;
+  }
+
+  .lp-cover {
+    max-width: 15rem;
+  }
+
+  .lp-facts,
+  .lp-cards {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .lp-contents {
+    columns: 1;
+  }
+
+  .lp-facts {
     gap: 1rem;
   }
 
-  .md-typeset .book-hero > p:first-child {
-    flex: 0 0 auto;
-    width: 9rem;
+  .md-typeset .lp-extract {
+    padding: 1.5rem 1.3rem 1.3rem;
   }
 }
 
@@ -546,34 +751,12 @@
   margin: -0.6em 0 1.8em;
 }
 
-/* On the landing page: two ways in, for a person and for an agent. */
-.book-doors {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(17rem, 100%), 1fr));
-  gap: 1rem;
-  margin: 1.5em 0;
-}
-
-.book-doors > div {
-  background: var(--tg-surface);
-  border: 1px solid var(--tg-border-strong);
-  border-radius: 10px;
-  padding: 0.2em 1.1em;
-}
-
+/* A prompt to copy. */
 .md-typeset .book-prompt {
   font-family: var(--md-code-font-family, monospace);
   font-size: 0.8em;
   overflow-wrap: anywhere;
   color: var(--tg-muted);
-}
-
-/* On the landing page: the book is open. The orange edge marks it as the
- * one thing to notice after the title. */
-.md-typeset .book-open {
-  border-left: 3px solid var(--tg-accent);
-  padding: 0.1em 0 0.1em 1em;
-  margin: 1.5em 0;
 }
 
 /* Under each book page: how to change it, and the PDF. */

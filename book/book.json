@@ -1,6 +1,7 @@
 {
-  "title": "Bittensor from A to Z",
-  "subtitle": "A book for readers who know nothing about Bittensor, and nothing about crypto",
+  "title": "May the Best Mind Win",
+  "subtitle": "Bittensor, and the race to build AI in the open",
+  "series": "The A to Z of Bittensor",
   "cover_line": "An open book: anyone can correct it or improve it",
   "edition": "Edition 1, open review, December 2026",
   "facts_as_of": "16–18 November 2026",
@@ -19,6 +20,7 @@
     },
     {
       "title": "Part I. The big idea",
+      "line": "What Bittensor is, in plain words, through one competition and one day.",
       "intro": "Part I has three chapters. The first explains the problem in artificial intelligence that Bittensor was built to solve, the bet it makes to solve it, and why that bet is interesting. The second explains what a subnet is and gives the whole idea in one picture. The third follows one imaginary competition through a single day. By the end of Part I you will know what Bittensor is, what happens inside it, and why people take part, without any technical vocabulary beyond five words: *subnet*, *miner*, *validator*, *owner* and *token*.",
       "pages": [
         "chapter-01-why-bittensor-exists",
@@ -28,6 +30,7 @@
     },
     {
       "title": "Part II. The crypto you need",
+      "line": "Blockchains, tokens and wallets. One chapter, and nothing more than you need.",
       "intro": "Part I ended on a question: how can a network pay strangers all over the world, automatically, under rules that anyone can check? Bittensor's answer is a currency kept on a blockchain. Part II has a single chapter. It explains the few blockchain ideas the rest of the book relies on: what a blockchain is, who writes it, what a token and a wallet are, and why Bittensor gives every participant two different keys. Readers who already know how blockchains and wallets work can skip to the section \"Two keys: why Bittensor splits your identity in two\", which is specific to Bittensor.",
       "pages": [
         "chapter-04-blockchains-tokens-wallets-and-keys-in-fifteen-minutes"
@@ -35,6 +38,7 @@
     },
     {
       "title": "Part III. The participants",
+      "line": "Who does the work, who judges it, who pays, and who makes the rules.",
       "intro": "Every economy is made of people who want different things. Part III introduces the seven groups that make up Bittensor's economy, one chapter each: the miners who do the work, the validators who judge it, the stakers who back the validators, the owners who create subnets, the root stakers who invest across all subnets at once, the customers who pay for what subnets produce, and the people who set the rules of the whole system.\n\nEach chapter explains what the group does, what it wants, what it risks, and what it can and cannot do. How exactly each group is paid is the subject of Part IV; here the aim is to know who is who.",
       "pages": [
         "chapter-05-miners",
@@ -48,6 +52,7 @@
     },
     {
       "title": "Part IV. The money",
+      "line": "Where the tokens come from, where they go, and what customers really pay.",
       "intro": "Part III introduced the people. Part IV follows the money between them. It answers five questions, one or two chapters each: where TAO comes from (Chapter 12); how each subnet's token is priced (Chapter 13); how the network decides each subnet's share of new TAO, and what that TAO does when it arrives (Chapter 14); how a subnet splits its own new tokens (Chapter 15); and what staking earns (Chapter 16). Chapter 17 puts it all together for WeatherNet, in numbers, and Chapter 18 compares the newly created tokens with the money real customers pay.\n\nThis is the part where the numbers matter most and change most often. Every figure is dated, and most come from mid-November 2026.",
       "pages": [
         "chapter-12-where-tao-comes-from",
@@ -61,6 +66,7 @@
     },
     {
       "title": "Part V. Inside a subnet",
+      "line": "How a competition lives, scores, pays and dies.",
       "intro": "Parts III and IV described the people and the money. Part V opens up a single competition: how a subnet is born, lives and dies (Chapter 19); how its slots work (Chapter 20); how the network turns validators' scores into pay, step by step (Chapter 21); and the tools an owner has (Chapter 22).",
       "pages": [
         "chapter-19-the-life-of-a-subnet",
@@ -71,6 +77,7 @@
     },
     {
       "title": "Part VI. From theory to reality",
+      "line": "The crises, the successes, the failures, and what the network is made of today.",
       "intro": "Parts IV and V explained how Bittensor is meant to work: how the money is created and shared, and how a subnet turns scores into pay. Part VI asks how it has worked in practice, which is what anyone deciding whether to take part, or to build a subnet in Part VII, needs to know first. It looks back at how Bittensor's rules changed and the crises along the way (Chapter 23), maps what today's 128 subnets actually do (Chapter 24), and asks what the successful ones have in common (Chapter 25) and why most of the others struggle (Chapter 26).",
       "pages": [
         "chapter-23-how-bittensor-got-here-rule-changes-and-crises",
@@ -81,6 +88,7 @@
     },
     {
       "title": "Part VII. Building on Bittensor",
+      "line": "Design a test that can't be cheated, launch it, and survive the first year.",
       "intro": "Part VII is for readers who want to build on Bittensor: how to design the rules of a competition (Chapter 27), how to launch a subnet (Chapter 28), and how experienced people judge a subnet, including Bittensor's co-founder (Chapter 29).",
       "pages": [
         "chapter-27-designing-an-incentive-mechanism",
@@ -90,6 +98,7 @@
     },
     {
       "title": "Conclusion",
+      "line": "Where it is heading, and what it still has to prove.",
       "intro": "The conclusion looks forward and back: at what has been announced and the trends to watch (Chapter 30), and at how far Bittensor's bet had got by November 2026, measured against the three problems set out in Chapter 1 (Chapter 31).",
       "pages": [
         "chapter-30-where-bittensor-is-heading",
@@ -98,6 +107,7 @@
     },
     {
       "title": "Appendices",
+      "line": "A glossary, the key numbers, the common mistakes, and how to check everything yourself.",
       "pages": [
         "appendix-a-glossary",
         "appendix-b-key-numbers-with-dates",

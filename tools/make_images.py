@@ -71,14 +71,14 @@ def card():
 
     logo(card, (left, 72), 44)
 
-    tracked(draw, (left, 186), "EDITION 1 · OPEN REVIEW", font(MONO, 20), ORANGE, 0.08)
-    title = font(SANS_SEMIBOLD, 76)
-    tracked(draw, (left, 222), "Bittensor from", title, INK, -0.03)
-    tracked(draw, (left, 310), "A to Z", title, INK, -0.03)
-    subtitle = font(SANS, 30)
-    draw.text((left, 428), "A book for readers who know nothing", font=subtitle, fill=GREY)
-    draw.text((left, 470), "about Bittensor, and nothing about crypto", font=subtitle, fill=GREY)
-    draw.text((left, 540), "Free to read. Open for anyone to improve.", font=font(SANS, 24), fill=GREY)
+    tracked(draw, (left, 186), "THE A TO Z OF BITTENSOR", font(MONO, 20), ORANGE, 0.08)
+    title = font(SANS_SEMIBOLD, 80)
+    tracked(draw, (left, 218), "May the Best", title, INK, -0.035)
+    tracked(draw, (left, 304), "Mind Win", title, INK, -0.035)
+    subtitle = font(SANS, 31)
+    draw.text((left, 426), "Bittensor, and the race", font=subtitle, fill=GREY)
+    draw.text((left, 468), "to build AI in the open", font=subtitle, fill=GREY)
+    draw.text((left, 540), "A free, open book", font=font(SANS, 24), fill=GREY)
 
     cover = Image.open(ASSETS / "cover.png").convert("RGBA")
     height = 486
