@@ -36,23 +36,25 @@ And people cheat, constantly and with real talent. They copy each other. They en
 
 Then there is the money. The customer revenue that can be found for its subnets adds up to about $54 million a year.[^taopill] Compare that with the number at the top of this page.
 
-So is this a new way to organise human work, or an elaborate machine for printing money? I have bet my career on the first. Here is why.
+So is this a new way to organise human work, or an elaborate machine for printing money? I believe it is the first. I have bet my career on it.
 
-### Why I believe in it anyway
+### Why I believe in Bittensor
+
+You should know where your author stands, so here it is: I absolutely believe in Bittensor. Who will control artificial intelligence is one of the biggest and most pressing problems of our time, and Bittensor is, in my view, the best attempt anyone has made at solving it. If I turn out to be wrong, I will own it.
 
 In March 2026, at least seventy participants trained an AI model together over the internet, through Bittensor. Nobody had picked them. There was no list to be on and no interview to pass. On a standard test of knowledge, their model did about as well as the one Meta had released less than three years earlier, trained the usual way, inside its own walls.[^covenant-72b]
 
-The team behind it is the one that walked out a month later. The model is still there for anyone to download, and so is the proof that it can be done. Jack Clark, one of the founders of Anthropic, a rival lab, called it "a meaningful win". He also said it was "a long way from the frontier", and he was right about that too.[^clark]
+The team behind it is the one that walked out a month later. The model is still there for anyone to download, and so is the proof that it can be done. Jack Clark, one of the founders of Anthropic, called it "a meaningful win". He also said it was "a long way from the frontier". It is. What excites me is the direction.[^clark]
 
 People use what gets built here. Researchers from Harvard and the University of Chicago, working with the team of one subnet, Chutes, studied a year of its traffic: 6.1 billion requests, from 315,000 users.[^chutes-year] I doubt many of them know what a subnet is. I like that.
 
-And you don't have to care about crypto to see why this matters. This year the Pope wrote about who controls data and computing power: "When such power is concentrated in the hands of a few, it tends to become opaque and evade public oversight."[^pope] Yann LeCun, one of the scientists who made modern AI possible, said that keeping AI under lock and key would be "as if only 3 companies in the world could print books and newspapers".[^lecun] Even the head of OpenAI warns that "we could end up in a world with too much concentration of power".[^altman] None of them was talking about Bittensor, and none of them was asking for a blockchain. They were describing the problem. Bittensor is the most serious attempt at an answer that I have found.
+And you don't have to care about crypto to see why this matters. This year the Pope wrote about who controls data and computing power: "When such power is concentrated in the hands of a few, it tends to become opaque and evade public oversight."[^pope] Yann LeCun, one of the scientists who made modern AI possible, said that keeping AI under lock and key would be "as if only 3 companies in the world could print books and newspapers".[^lecun] Even the head of OpenAI warns that "we could end up in a world with too much concentration of power".[^altman] None of them was talking about Bittensor, and none of them was asking for a blockchain. They were describing the problem. Bittensor is the solution I am betting on.
 
 Here is what I believe. Talent is everywhere, and the doors are in a few cities. Somewhere there is a student who could improve the way machines think, and who will never get a visa, an interview or a reply. Give that student a task, a fair score and a way to be paid, and nobody has to be convinced to let them in. Do it a thousand times over, and intelligence becomes something people everywhere build, and own a part of, instead of something they rent.
 
-It may never catch up with the giants. The head of Epoch AI, a research institute that measures these things, doesn't expect it to this decade.[^epoch] I can live with that. I don't need Bittensor to beat them. I want there to be another door.
+The head of Epoch AI, a research institute that measures these things, doesn't expect networks like this to catch up with the giants this decade.[^epoch] Maybe so. I am not betting on a date. I am betting that a competition open to everyone will find the people that closed labs never meet, and that in the end this counts for more than a head start.
 
-I can't prove any of this to you, and you should be suspicious of anyone who says they can.
+That is my conviction, and I won't hide it behind a neutral tone. The chapters are a different matter. There, I have tried to be as neutral as I can, and to give you everything you need to disagree with me.
 
 ### Don't trust me
 

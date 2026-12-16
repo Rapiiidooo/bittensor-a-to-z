@@ -6,6 +6,8 @@ People come to Bittensor through very different doors. Some want a team they cou
 
 This book is for all of them, and it assumes that none of them knows anything about Bittensor or crypto. Find yourself below.
 
+**If some words here are new to you, or an idea isn't clear yet, that is completely normal.** This page talks about subnets, miners and tokens before the book has explained them. Take what you can from it, start reading, and come back as you advance. Each time, more of it will make sense, and you may find that you belong in a different section than you thought.
+
 ### You want to build a company
 
 Building something technical usually starts with people. You raise money, spend months looking for engineers, hire the ones who say yes, and pay them whether or not their ideas work. You are betting on the few people you managed to find.
