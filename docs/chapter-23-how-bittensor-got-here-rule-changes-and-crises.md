@@ -31,7 +31,7 @@ The table lists the changes that matter most for understanding today's network. 
 
 Two changes have no clear date. Registration once required solving a computing puzzle ("proof of work", as in Bitcoin) and is now bought with a TAO fee, which is recycled; and a **Senate** of the largest root validators, which could veto proposals, has been removed from the software.[^docs-validating]
 
-The rules kept moving after this book's snapshot. By 26 November 2026 the administrators had raised the limit on subnets from 128 to 160, and new subnets were being registered under numbers 129 and up.[^ts-limit] On 3 December an upgrade let gamma credits be transferred between wallets, and on 10 December another added a lending module, switched off for now.[^bt-releases]
+The rules kept moving after this book's snapshot. By 26 November 2026 the administrators had raised the limit on subnets from 128 to 160, and new subnets were being registered under numbers 129 and up.[^ts-limit] On 16 December, 139 subnets existed, and 135 of them had started.[^ts-open] On 3 December an upgrade let gamma credits be transferred between wallets, and on 10 December another added a lending module, switched off for now.[^bt-releases]
 
 ### Conflicts and crises
 
@@ -180,3 +180,5 @@ For anyone choosing a subnet to stake in, work for or build on, these episodes s
 [^code-coinbase]: Subtensor (Bittensor's chain software), version 490, emission code: `coinbase/run_coinbase.rs`, `coinbase/subnet_emissions.rs`, `coinbase/block_emission.rs`. https://github.com/RaoFoundation/subtensor/tree/v490
 
 [^gitlab]: GitLab, "GitLab uncovers Bittensor theft campaign via PyPI", 6 August 2025. https://about.gitlab.com/blog/gitlab-uncovers-bittensor-theft-campaign-via-pypi
+
+[^ts-open]: Chain storage read through the Taostats RPC on 16 December 2026, block 9,735,719: `NetworksAdded` (139 subnets, root not counted), `FirstEmissionBlockNumber` and `SubnetAlphaOutEmission` (135 started and issuing their token; subnets 109, 134, 138 and 139 had not started).

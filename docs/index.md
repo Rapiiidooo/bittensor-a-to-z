@@ -24,8 +24,7 @@ book/book.json. The words outside them are the site's own. -->
 
 <div class="lp-facts">
 <a href="preface/#fn:issued-2026"><strong>$755 million</strong> in new tokens, created in 2026 to pay the people who take part</a>
-<a href="preface/#fn:ts-subnets"><strong>128</strong> competitions open at once in November 2026, for anyone, anywhere</a>
-<a href="preface/#fn:covenant-72b"><strong>70+ strangers</strong> trained one AI model together over the internet, with 72 billion parameters</a>
+<a href="chapter-23-how-bittensor-got-here-rule-changes-and-crises/#fn:ts-open"><strong>135</strong> open competitions, as of December 2026, for anyone, anywhere</a>
 </div>
 
 <h2>Which one are you?</h2>
