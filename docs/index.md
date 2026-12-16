@@ -14,7 +14,7 @@ book/book.json. The words outside them are the site's own. -->
 <p class="lp-label">A free, open book</p>
 <h1>May the Best Mind Win</h1>
 <p class="lp-subtitle">%%subtitle%%</p>
-<p>Right now, strangers all over the world are competing to train AI models, design chips and search for new drugs. Nobody hired them. A network called Bittensor scores their work and pays for the best of it. In 2026 alone, it has paid the people who take part more than half a billion dollars, in its own tokens.</p>
+<p>Right now, strangers all over the world are competing to train AI models, design chips and search for new drugs. Nobody hired them. A network called Bittensor scores their work and pays for the best of it. In 2026 alone, it has paid the people who take part more than half a billion dollars.</p>
 <p>This book explains how it works, and why it could fundamentally change who gets to build and own AI.</p>
 <p class="lp-buttons"><a class="md-button md-button--primary" href="preface/">Start reading</a> <a class="md-button" href="%%pdf%%">Download the PDF</a></p>
 <p class="lp-small">The preface takes 6 minutes. Most chapters take about 5. Free, no&nbsp;sign&#8209;up.</p>
