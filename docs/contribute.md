@@ -57,9 +57,9 @@ A good source lets a stranger check the fact: the chain itself, Bittensor's code
 
 ### Who decides
 
-The founders of taogalaxy (Allan, Adrien and Pierre-Louis) read every pull request. One of them must approve it, and none of them can approve their own. Chapter 23, which tells the story of conflicts and names people, needs two approvals.
+Allan, who started this book, reads every pull request and decides what goes in. His own changes are proposed the same way, in public, so anyone can read and question them. Chapter 23 tells the story of conflicts and names people, so a change there needs especially strong sources.
 
-We aim to give a first answer within two days. When we refuse a change, we say why in the pull request, where everyone can read it. The preface is a signed, personal text, so only its author changes it.
+He aims to give a first answer within two days. When he refuses a change, he says why in the pull request, where everyone can read it. The preface is his own signed text, so only he changes it.
 
 ### What you get
 
