@@ -1,11 +1,112 @@
 # Bittensor from A to Z
 
-The website of the book *Bittensor from A to Z*, published by taogalaxy:
-**https://tao-galaxy.github.io/bittensor-a-to-z/**
+**A free, open book that explains Bittensor from zero, to readers who know nothing about it and nothing about crypto.**
 
-Anyone can read the whole book online, with no sign-up, or download the PDF.
+**[Read it online](https://tao-galaxy.github.io/bittensor-a-to-z/)** · [Download the PDF](docs/assets/Bittensor-A-to-Z-Edition-1.pdf) · **[Contribute](CONTRIBUTING.md)**
 
-## What is in this repository
+> **Status: Edition 1, in open review.** We are looking for people who know a part of Bittensor well to read the chapter about it and correct it, before the public launch. Everyone whose change is accepted can be named in the book.
+
+## Why this book exists
+
+Bittensor pays strangers all over the world to compete at useful work. It is one of the more interesting experiments in AI and crypto, and it is hard to learn: the rules change often, and almost everyone who explains it has something to gain.
+
+This book starts from nothing, gives a numbered source for every fact, and covers the crises and the criticism as openly as the promise. It doesn't tell you what to buy.
+
+## It is open
+
+Bittensor is too large, and changes too fast, for one team to describe it alone. Anyone can correct or improve this book, through the same process as its founders: a pull request.
+
+1. Click **Edit this page** at the bottom of any page of [the book](https://tao-galaxy.github.io/bittensor-a-to-z/).
+2. Make your change, with its source.
+3. Send it. Automatic checks run, and a person answers.
+
+No replacement text? [Report a problem](https://github.com/tao-galaxy/bittensor-a-to-z/issues/new?template=problem.yml). Something bigger, or a translation? [Propose it](https://github.com/tao-galaxy/bittensor-a-to-z/issues/new?template=proposal.yml). The rules are in [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Contents
+
+**Before you start**
+
+- [Preface: No CV needed](docs/preface.md)
+- [About this book](docs/about.md)
+- [Contribute to this book](docs/contribute.md)
+
+**Part I. The big idea**
+
+- [Chapter 1. Why Bittensor exists](docs/chapter-01-why-bittensor-exists.md)
+- [Chapter 2. The idea in one picture](docs/chapter-02-the-idea-in-one-picture.md)
+- [Chapter 3. A day in the life of one subnet](docs/chapter-03-a-day-in-the-life-of-one-subnet.md)
+
+**Part II. The crypto you need**
+
+- [Chapter 4. Blockchains, tokens, wallets and keys in fifteen minutes](docs/chapter-04-blockchains-tokens-wallets-and-keys-in-fifteen-minutes.md)
+
+**Part III. The participants**
+
+- [Chapter 5. Miners](docs/chapter-05-miners.md)
+- [Chapter 6. Validators](docs/chapter-06-validators.md)
+- [Chapter 7. Stakers](docs/chapter-07-stakers.md)
+- [Chapter 8. Subnet owners](docs/chapter-08-subnet-owners.md)
+- [Chapter 9. Root](docs/chapter-09-root.md)
+- [Chapter 10. Customers](docs/chapter-10-customers.md)
+- [Chapter 11. Who sets the rules](docs/chapter-11-who-sets-the-rules.md)
+
+**Part IV. The money**
+
+- [Chapter 12. Where TAO comes from](docs/chapter-12-where-tao-comes-from.md)
+- [Chapter 13. Subnet tokens, pools and prices](docs/chapter-13-subnet-tokens-pools-and-prices.md)
+- [Chapter 14. How the network shares out new TAO](docs/chapter-14-how-the-network-shares-out-new-tao.md)
+- [Chapter 15. How a subnet splits its own tokens](docs/chapter-15-how-a-subnet-splits-its-own-tokens.md)
+- [Chapter 16. What staking earns](docs/chapter-16-what-staking-earns.md)
+- [Chapter 17. Following the money: WeatherNet in numbers](docs/chapter-17-following-the-money-weathernet-in-numbers.md)
+- [Chapter 18. Real revenue and newly created tokens](docs/chapter-18-real-revenue-and-newly-created-tokens.md)
+
+**Part V. Inside a subnet**
+
+- [Chapter 19. The life of a subnet](docs/chapter-19-the-life-of-a-subnet.md)
+- [Chapter 20. Slots](docs/chapter-20-slots.md)
+- [Chapter 21. Yuma Consensus, step by step](docs/chapter-21-yuma-consensus-step-by-step.md)
+- [Chapter 22. The owner's toolbox](docs/chapter-22-the-owners-toolbox.md)
+
+**Part VI. From theory to reality**
+
+- [Chapter 23. How Bittensor got here: rule changes and crises](docs/chapter-23-how-bittensor-got-here-rule-changes-and-crises.md)
+- [Chapter 24. A map of today's subnets](docs/chapter-24-a-map-of-todays-subnets.md)
+- [Chapter 25. What successful subnets have in common](docs/chapter-25-what-successful-subnets-have-in-common.md)
+- [Chapter 26. Why subnets fail](docs/chapter-26-why-subnets-fail.md)
+
+**Part VII. Building on Bittensor**
+
+- [Chapter 27. Designing an incentive mechanism](docs/chapter-27-designing-an-incentive-mechanism.md)
+- [Chapter 28. Launching a subnet](docs/chapter-28-launching-a-subnet.md)
+- [Chapter 29. How experienced people judge a subnet](docs/chapter-29-how-experienced-people-judge-a-subnet.md)
+
+**Conclusion**
+
+- [Chapter 30. Where Bittensor is heading](docs/chapter-30-where-bittensor-is-heading.md)
+- [Chapter 31. What Bittensor still has to prove](docs/chapter-31-what-bittensor-still-has-to-prove.md)
+
+**Appendices**
+
+- [Appendix A. Glossary](docs/appendix-a-glossary.md)
+- [Appendix B. Key numbers, with dates](docs/appendix-b-key-numbers-with-dates.md)
+- [Appendix C. Common misconceptions](docs/appendix-c-common-misconceptions.md)
+- [Appendix D. How to check facts yourself](docs/appendix-d-how-to-check-facts-yourself.md)
+- [Appendix E. Sources](docs/appendix-e-sources.md)
+- [Appendix F. Key resources for newcomers](docs/appendix-f-key-resources-for-newcomers.md)
+- [Appendix G. How this book was made](docs/appendix-g-how-this-book-was-made.md)
+- [Contributors](docs/contributors.md)
+
+## Who made it
+
+Allan started it, directing AI agents that researched and drafted the first edition ([how](docs/appendix-g-how-this-book-was-made.md)). Adrien and Pierre-Louis reviewed it. It is published by [taogalaxy](https://taogalaxy.com), which builds software for investors in Bittensor subnet tokens and whose founders plan to launch a subnet. [Contributors](docs/contributors.md) names everyone who improved it.
+
+## Licence
+
+The book (text, cover and PDF) is © 2026 taogalaxy and contributors, under [CC BY 4.0](LICENSE): share it, translate it and adapt it, with credit. Quotations from third parties remain the property of their authors. The code is under [MIT](LICENSE-CODE). The fonts are Geist and Geist Mono, under the SIL Open Font Licence (`docs/assets/fonts/LICENSE-Geist.txt`), and part of DejaVu Sans Mono, under its own free licence (`docs/assets/fonts/LICENSE-DejaVu.txt`). taogalaxy's name and logo are not covered by these licences.
+
+---
+
+## For maintainers: what is in this repository
 
 | Path | What it is |
 |---|---|
@@ -24,7 +125,9 @@ Anyone can read the whole book online, with no sign-up, or download the PDF.
 | `tools/make_images.py` | Makes the share card, the favicon, the bar's symbol and the arrow font, from the landing page's repository (read only) |
 
 The text is edited here, in `docs/`, and nowhere else. Every pull request is
-built and checked; merging one publishes it on the site.
+built and checked; merging one publishes it on the site. `main` accepts changes
+only through a pull request approved by someone other than its author; Chapter 23
+needs two approvals, and the preface is changed only by its author.
 
 ## Publishing a new edition
 
@@ -60,13 +163,3 @@ domain in the repository's Pages settings, and change `site_url`. GitHub then
 redirects the old addresses to the new one.
 The site sets no cookies, has no analytics and loads nothing from other
 websites. It collects no personal data.
-
-## Licence
-
-The book, its text and the PDF are © 2026 taogalaxy, published under the
-[Creative Commons Attribution 4.0 licence (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
-Quotations from third parties remain the property of their authors.
-The fonts are Geist and Geist Mono, taogalaxy.com's, under the SIL Open Font
-Licence (`docs/assets/fonts/LICENSE-Geist.txt`), and, for two diagram arrows
-Geist Mono lacks, part of DejaVu Sans Mono, under its own free licence
-(`docs/assets/fonts/LICENSE-DejaVu.txt`).

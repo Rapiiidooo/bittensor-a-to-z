@@ -1,0 +1,16 @@
+name: Propose something bigger
+description: A new chapter, a reorganisation, a translation. Ask before you write it.
+labels: [proposal]
+body:
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What would you add or change?
+    validations:
+      required: true
+  - type: textarea
+    id: reader
+    attributes:
+      label: What would a newcomer understand better afterwards?
+    validations:
+      required: true

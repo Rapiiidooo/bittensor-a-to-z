@@ -1,7 +1,8 @@
 {
   "title": "Bittensor from A to Z",
   "subtitle": "A book for readers who know nothing about Bittensor, and nothing about crypto",
-  "edition": "Edition 1, December 2026",
+  "cover_line": "An open book: anyone can correct it or improve it",
+  "edition": "Edition 1, open review, December 2026",
   "facts_as_of": "16–18 November 2026",
   "publisher": "taogalaxy",
   "licence": "CC BY 4.0",
@@ -10,7 +11,8 @@
       "title": null,
       "pages": [
         "preface",
-        "about"
+        "about",
+        "contribute"
       ]
     },
     {
@@ -101,7 +103,8 @@
         "appendix-d-how-to-check-facts-yourself",
         "appendix-e-sources",
         "appendix-f-key-resources-for-newcomers",
-        "appendix-g-how-this-book-was-made"
+        "appendix-g-how-this-book-was-made",
+        "contributors"
       ]
     }
   ]

@@ -539,11 +539,23 @@
   }
 }
 
-/* Under each book page: the PDF and "Report an error". */
+/* On the landing page: the book is open. The orange edge marks it as the
+ * one thing to notice after the title. */
+.md-typeset .book-open {
+  border-left: 3px solid var(--tg-accent);
+  padding: 0.1em 0 0.1em 1em;
+  margin: 1.5em 0;
+}
+
+/* Under each book page: how to change it, and the PDF. */
 .md-typeset .book-after {
   margin-top: 2.5em;
   padding-top: 1em;
   border-top: 1px solid var(--tg-border);
   font-size: 0.85em;
   color: var(--tg-muted);
+}
+
+.md-typeset .book-after .md-button {
+  margin: 0.3em 0.3em 0.3em 0;
 }
