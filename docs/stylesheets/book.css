@@ -539,6 +539,35 @@
   }
 }
 
+/* Under each page's title: use the page with an AI. */
+.md-typeset .book-agent {
+  font-size: 0.85em;
+  color: var(--tg-muted);
+  margin: -0.6em 0 1.8em;
+}
+
+/* On the landing page: two ways in, for a person and for an agent. */
+.book-doors {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(17rem, 100%), 1fr));
+  gap: 1rem;
+  margin: 1.5em 0;
+}
+
+.book-doors > div {
+  background: var(--tg-surface);
+  border: 1px solid var(--tg-border-strong);
+  border-radius: 10px;
+  padding: 0.2em 1.1em;
+}
+
+.md-typeset .book-prompt {
+  font-family: var(--md-code-font-family, monospace);
+  font-size: 0.8em;
+  overflow-wrap: anywhere;
+  color: var(--tg-muted);
+}
+
 /* On the landing page: the book is open. The orange edge marks it as the
  * one thing to notice after the title. */
 .md-typeset .book-open {

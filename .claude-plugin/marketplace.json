@@ -1,0 +1,12 @@
+{
+  "name": "bittensor-a-to-z",
+  "description": "The open book Bittensor from A to Z, as a skill for AI agents",
+  "owner": { "name": "taogalaxy", "url": "https://taogalaxy.com" },
+  "plugins": [
+    {
+      "name": "bittensor-book",
+      "source": "./plugins/bittensor-book",
+      "description": "Answers questions about Bittensor, and helps you build on it, from an open book with a source for every fact"
+    }
+  ]
+}

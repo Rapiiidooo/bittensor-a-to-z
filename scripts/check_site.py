@@ -16,7 +16,9 @@ It fails (exit code 1) and lists every problem if any of these is wrong:
   - every page carries the licence, "Not financial advice", the canonical
     address, a description and the share image;
   - every link inside the site leads to a page that exists, and the landing
-    page has no slot left unfilled.
+    page has no slot left unfilled;
+  - the files for AI agents are there: llms.txt lists every page, and each
+    page is also served as plain Markdown, with its notes.
 """
 import html as html_text
 import re
@@ -144,6 +146,17 @@ def main() -> int:
         problems.append(
             f"sitemap: missing {sorted(expected - listed)}, unexpected {sorted(listed - expected)}"
         )
+
+    # For AI agents: the map lists every page, each page is there as plain text with its notes.
+    map_ = (SITE / "llms.txt").read_text(encoding="utf-8") if (SITE / "llms.txt").is_file() else ""
+    for page in PAGES:
+        plain = SITE / page.slug / "index.md"
+        if f"({SITE_URL}{page.slug}/index.md)" not in map_:
+            problems.append(f"llms.txt: does not list {page.slug}")
+        if not plain.is_file() or len(re.findall(r"^\[\^[^\]]+\]:", plain.read_text(encoding="utf-8"), re.M)) < len(page.notes):
+            problems.append(f"{page.slug}/index.md: missing, or without its notes")
+    if not (SITE / "llms-full.txt").is_file():
+        problems.append("llms-full.txt: missing")
 
     robots = SITE / "robots.txt"
     if not robots.exists() or f"Sitemap: {SITE_URL}sitemap.xml" not in robots.read_text(encoding="utf-8"):

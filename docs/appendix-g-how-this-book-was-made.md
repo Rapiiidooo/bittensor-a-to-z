@@ -2,7 +2,7 @@
 title: "Appendix G. How this book was made"
 ---
 
-This book was written by AI agents working under the direction of the taogalaxy team, who reviewed it by hand at each stage. This appendix explains how, so that you can judge how far to trust it.
+This book was written by AI agents working under the direction of the taogalaxy team, who reviewed it by hand at each stage. We are proud of that. This appendix explains how, so that you can judge how far to trust it, and reuse the method.
 
 **The tools.** The research and the writing were done with Claude, Anthropic's AI model, running in Claude Code, a program that lets the model read and write files, run commands and search the web. An AI **agent** here means one copy of the model given a single job: a written role, the files it may read, the file it must write, and a limit on web searches. One coordinating agent handed out the jobs, checked the results and wrote the chapters. A small monitoring program flagged any agent that read or wrote outside its job, or went over its budget, for the coordinator to look at.
 

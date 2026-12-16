@@ -7,6 +7,7 @@ Anyone can improve this book, and everyone goes through the same process: a pull
 | You want to | Do this |
 |---|---|
 | Fix or improve something | Click **Edit this page** at the bottom of any page of the book, or edit the file in [`docs/`](docs) here. GitHub makes your copy and opens the pull request |
+| Do it with your AI agent | Fork this repository and open it with your agent: it reads [`AGENTS.md`](AGENTS.md). Ask for one thing, such as "check the facts in Chapter 14" |
 | Point at a problem without fixing it | [Report a problem](https://github.com/tao-galaxy/bittensor-a-to-z/issues/new?template=problem.yml) |
 | Add a chapter, reorganise, translate | [Propose it first](https://github.com/tao-galaxy/bittensor-a-to-z/issues/new?template=proposal.yml) |
 
