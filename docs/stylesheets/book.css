@@ -520,7 +520,7 @@
   width: 100%;
   height: auto;
   border-radius: 4px;
-  box-shadow: 0 24px 50px rgba(10, 32, 48, 0.28), 0 3px 8px rgba(10, 32, 48, 0.2);
+  box-shadow: 0 24px 50px rgba(80, 30, 8, 0.28), 0 3px 8px rgba(80, 30, 8, 0.18);
 }
 
 .md-typeset .lp-buttons {
@@ -612,7 +612,7 @@
   max-width: none;
   margin: 0 0 2.6rem;
   padding: 2.2rem 2.4rem 1.9rem;
-  background: #0e2b41;
+  background: var(--tg-accent);
   border-radius: 12px;
   text-align: left;
 }
@@ -621,7 +621,7 @@
   border: 0;
   margin: 0;
   padding: 0;
-  color: #eaf3f9;
+  color: #fff1e9;
 }
 
 .md-typeset .lp-extract p {
@@ -643,11 +643,12 @@
   margin: 1em 0 0;
   font-style: normal;
   font-size: 0.88em;
-  color: #a9c6da;
+  color: #ffd9c6;
 }
 
 .md-typeset .lp-extract figcaption a {
-  color: #ff9a5c;
+  color: #ffffff;
+  text-decoration: underline;
 }
 
 .lp-review {

@@ -94,7 +94,7 @@ def to_html() -> tuple[str, list, str]:
 
     def foot(name: str, words: str) -> None:
         words = words.replace("\\", "").replace('"', "\\22 ")
-        style = 'font: 400 7.6pt "Sans", sans-serif; color: #7a828c; vertical-align: top; padding-top: 5mm;'
+        style = 'font: 400 7.6pt "Sans", sans-serif; color: #857e77; vertical-align: top; padding-top: 5mm;'
         rules.append(f'@page {name} {{ @bottom-left {{ content: "{words}"; {style} white-space: nowrap; }} @bottom-right {{ content: counter(page); {style} }} }}')
 
     def heading(title: str, anchor: str) -> str:
@@ -139,11 +139,11 @@ def board() -> str:
     for x, y in places:
         cx, cy = 4 + 8 * x, 4 + 8 * y
         if (x, y) == best:
-            dots.append(f'<circle cx="{cx}" cy="{cy}" r="7.6" fill="#ff7a2f" opacity=".13"/><circle cx="{cx}" cy="{cy}" r="5" fill="#ff7a2f" opacity=".24"/><circle cx="{cx}" cy="{cy}" r="2.7" fill="#ff8a45"/>')
+            dots.append(f'<circle cx="{cx}" cy="{cy}" r="7.6" fill="#ffffff" opacity=".14"/><circle cx="{cx}" cy="{cy}" r="5" fill="#ffffff" opacity=".28"/><circle cx="{cx}" cy="{cy}" r="2.7" fill="#ffffff"/>')
         elif (x, y) in paid:
-            dots.append(f'<circle cx="{cx}" cy="{cy}" r="{chance.uniform(1.35, 1.9):.2f}" fill="#bfe0f5" opacity="{chance.uniform(.7, 1):.2f}"/>')
+            dots.append(f'<circle cx="{cx}" cy="{cy}" r="{chance.uniform(1.35, 1.9):.2f}" fill="#ffd9c4" opacity="{chance.uniform(.72, 1):.2f}"/>')
         else:
-            dots.append(f'<circle cx="{cx}" cy="{cy}" r="1.05" fill="#7fa9c6" opacity="{chance.uniform(.28, .46):.2f}"/>')
+            dots.append(f'<circle cx="{cx}" cy="{cy}" r="1.05" fill="#ffc7a8" opacity="{chance.uniform(.26, .42):.2f}"/>')
     return f'<svg class="board" viewBox="0 0 128 128" aria-hidden="true">{"".join(dots)}</svg>'
 
 
