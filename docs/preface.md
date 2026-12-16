@@ -42,7 +42,7 @@ So is this a new way to organise human work, or an elaborate machine for printin
 
 In March 2026, at least seventy participants trained an AI model together over the internet, through Bittensor. Nobody had picked them. There was no list to be on and no interview to pass. On a standard test of knowledge, their model did about as well as the one Meta had released less than three years earlier, trained the usual way, inside its own walls.[^covenant-72b]
 
-The team behind it is the one that walked out a month later. The model is still there for anyone to download, and so is the proof that it can be done. One of the founders of Anthropic, a rival lab, called it "a meaningful win". He also said it was "a long way from the frontier", and he was right about that too.[^clark]
+The team behind it is the one that walked out a month later. The model is still there for anyone to download, and so is the proof that it can be done. Jack Clark, one of the founders of Anthropic, a rival lab, called it "a meaningful win". He also said it was "a long way from the frontier", and he was right about that too.[^clark]
 
 People use what gets built here. Researchers from Harvard and the University of Chicago, working with the team of one subnet, Chutes, studied a year of its traffic: 6.1 billion requests, from 315,000 users.[^chutes-year] I doubt many of them know what a subnet is. I like that.
 

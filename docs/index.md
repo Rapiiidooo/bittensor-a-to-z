@@ -33,7 +33,7 @@ book/book.json and the About page. The words outside them are the site's own. --
 <div class="book-doors">
 <div>
 <p><strong>Read it yourself</strong></p>
-<p>Start with the <a href="preface/">preface</a>, or pick a chapter below.</p>
+<p>Start with the <a href="preface/">preface</a>. Building a company, competing, owning a piece, or just curious? <a href="who-this-book-is-for/">Find your way in</a>.</p>
 </div>
 <div>
 <p><strong>Give it to your agent</strong></p>
