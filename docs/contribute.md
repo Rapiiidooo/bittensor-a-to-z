@@ -18,13 +18,15 @@ Three things don't fit: promoting a subnet, a token or a product; price predicti
 
 ### How to propose a change
 
+There are two ways: by hand, below, or with your own AI agent, which [Use this book with your AI](use-with-ai.md) explains. They lead to the same pull request and the same rules.
+
 You need a web browser and a free GitHub account. There is nothing to install.
 
 1. Open the page on the book's website and click **Edit this page**, at the bottom.
 2. The first time, GitHub asks to make your own copy of the book. Click **Fork this repository**. Your changes happen in that copy.
 3. Change the text. If you add or change a fact, add its source (see below).
 4. Click **Commit changes**, then **Propose changes**, then **Create pull request**. A *pull request* is a proposed change that everyone can read and discuss.
-5. Fill in the short form: what you changed, why, and the source.
+5. Fill in the short form: what you changed, why, the source, and the AI you used, if any.
 
 Automatic checks then look for broken notes and links, and someone from the team reads your proposal. Keep each pull request to one subject, so it can be accepted quickly.
 
@@ -49,7 +51,7 @@ A good source lets a stranger check the fact: the chain itself, Bittensor's code
 1. **Every fact has a source and a date.** Bittensor's rules change often, so nobody can tell whether an undated fact still holds.
 2. **Plain words.** The reader knows nothing about Bittensor or crypto. Explain a new term the first time it appears.
 3. **Say where you stand.** If the passage is about your own subnet, your company or your investment, say so in the pull request. It doesn't rule you out: you may be the best person to write it.
-4. **AI is welcome, and you are responsible.** Use any tool you like. Check the result yourself before you send it.
+4. **AI is welcome, and you are responsible.** This book was written with AI, and we are proud of it. Say which one you used. Check the result yourself before you send it: open the source, and find the fact in it.
 5. **When good sources disagree, the book gives both.**
 6. **Your contribution is under the book's licence,** CC BY 4.0. You keep the rights to your own words. Anyone may reuse them, with credit.
 

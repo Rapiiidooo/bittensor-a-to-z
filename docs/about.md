@@ -8,7 +8,7 @@ title: "About this book"
 
 **Who published it, and their interest.** taogalaxy builds software for people who invest in Bittensor subnet tokens, and its founders plan to launch a subnet of their own. This book does not recommend any subnet, token or strategy, and it does not mention taogalaxy's products.
 
-**How it was made.** The book was researched and drafted with the help of AI (Claude, by Anthropic), from the chain's public records, its source code, the official documentation and public statements, and checked against the live chain. Every fact carries a numbered note giving its source, so you can check it yourself. Appendix G describes the method.
+**How it was made.** The book was researched and drafted with the help of AI (Claude, by Anthropic), from the chain's public records, its source code, the official documentation and public statements, and checked against the live chain. Every fact carries a numbered note giving its source, so you can check it yourself. Appendix G describes the method. Your own AI can read the book, and help you improve it: see [Use this book with your AI](use-with-ai.md).
 
 **This book is open.** Anyone can correct it or improve it, and the rules are the same for everyone, including the people who started it. The next page, [Contribute to this book](contribute.md), explains how. An accepted change appears on the website within minutes, and in the PDF with the next edition. The people who helped are named in [Contributors](contributors.md).
 

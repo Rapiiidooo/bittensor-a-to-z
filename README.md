@@ -22,6 +22,16 @@ Bittensor is too large, and changes too fast, for one team to describe it alone.
 
 No replacement text? [Report a problem](https://github.com/tao-galaxy/bittensor-a-to-z/issues/new?template=problem.yml). Something bigger, or a translation? [Propose it](https://github.com/tao-galaxy/bittensor-a-to-z/issues/new?template=proposal.yml). The rules are in [CONTRIBUTING.md](CONTRIBUTING.md).
 
+## Use it with your AI agent
+
+People and AI agents wrote this book together, and yours is welcome to read it and improve it.
+
+- **Ask about Bittensor:** give your agent [`llms.txt`](https://tao-galaxy.github.io/bittensor-a-to-z/llms.txt), the map of the book.
+- **Build on Bittensor:** install the book as a skill. In Claude Code: `/plugin install bittensor-book --marketplace tao-galaxy/bittensor-a-to-z`
+- **Improve the book:** fork this repository, open it with your agent, and ask it to check the facts of one chapter. It finds its instructions in [`AGENTS.md`](AGENTS.md). If it finds a real mistake, you're in the book.
+
+[Use this book with your AI](https://tao-galaxy.github.io/bittensor-a-to-z/use-with-ai/) explains each of these.
+
 ## Contents
 
 **Before you start**
@@ -29,6 +39,7 @@ No replacement text? [Report a problem](https://github.com/tao-galaxy/bittensor-
 - [Preface: No CV needed](docs/preface.md)
 - [About this book](docs/about.md)
 - [Contribute to this book](docs/contribute.md)
+- [Use this book with your AI](docs/use-with-ai.md)
 
 **Part I. The big idea**
 
@@ -120,6 +131,11 @@ The book (text, cover and PDF) is © 2026 taogalaxy and contributors, under [CC 
 | `docs/stylesheets/book.css` | The look: taogalaxy.com's colours and fonts, reading width and size, diagrams |
 | `scripts/check_text.py` | Checks the text: titles, source notes, page list. Runs first, on every pull request |
 | `scripts/build_pdf.py` | Builds the PDF from the same pages as the site |
+| `scripts/check_changes.py` | Lists, for the reviewer, each new site, command and change to a file that agents follow |
+| `scripts/agent_files.py` | Writes `llms.txt`, `llms-full.txt` and each page as plain Markdown, beside the site |
+| `AGENTS.md`, `.claude/skills/` | What an agent that wants to improve the book should know and do |
+| `plugins/bittensor-book/`, `.claude-plugin/` | The skill that lets an agent use the book while building on Bittensor |
+| `scripts/issued_tokens_value.py` | Recomputes the first figure of the preface |
 | `scripts/book.py` | Reads the pages and `book/book.json` for the scripts above |
 | `scripts/check_site.py` | Checks the built site; publishing stops if it fails |
 | `tools/make_images.py` | Makes the share card, the favicon, the bar's symbol and the arrow font, from the landing page's repository (read only) |

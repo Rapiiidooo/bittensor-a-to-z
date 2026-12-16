@@ -30,15 +30,27 @@ book/book.json and the About page. The words outside them are the site's own. --
 </div>
 </div>
 
+<div class="book-doors">
+<div>
+<p><strong>Read it yourself</strong></p>
+<p>Start with the <a href="preface/">preface</a>, or pick a chapter below.</p>
+</div>
+<div>
+<p><strong>Give it to your agent</strong></p>
+<p id="agent-prompt" class="book-prompt">Read %%site%%llms.txt, the map of the open book Bittensor from A to Z. Use the book to answer my questions about Bittensor, and tell me which chapter each answer comes from.</p>
+<p><a class="book-copy" data-copy="agent-prompt" href="#agent-prompt">Copy the prompt</a> · <a href="use-with-ai/">Install the skill</a></p>
+</div>
+</div>
+
 <div class="book-open" markdown>
 
-**This is an open book.** Anyone can correct it or improve it, from a typo to a missing chapter. It is in open review before its public launch, and everyone whose change is accepted can be named in it. [How to contribute](contribute.md)
+**This is an open book.** Anyone can correct it or improve it, from a typo to a missing chapter. It is in open review before its public launch, and everyone whose change is accepted can be named in it. [How to contribute](contribute.md), by hand or [with your agent](use-with-ai.md)
 
 </div>
 
 <div class="book-disclosure" markdown>
 
-Not financial advice. Published by [taogalaxy](https://taogalaxy.com), which builds software for investors in Bittensor subnet tokens. Researched and drafted with AI, reviewed by the taogalaxy team. Free to share under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/){ rel="license" }. The full statement is in [About this book](about.md).
+Not financial advice. Published by [taogalaxy](https://taogalaxy.com), which builds software for investors in Bittensor subnet tokens. Written by AI agents and people together: [how](appendix-g-how-this-book-was-made.md). Free to share under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/){ rel="license" }. The full statement is in [About this book](about.md).
 
 </div>
 

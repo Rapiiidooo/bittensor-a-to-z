@@ -23,6 +23,10 @@
     {% set share_description = config.site_description %}
   {% endif %}
   {% set share_image = config.site_url ~ "assets/social-card.png" %}
+  {% if not page.is_homepage %}
+  <link rel="alternate" type="text/markdown" href="index.md">
+  {% endif %}
+  <link rel="describedby" type="text/markdown" href="{{ 'llms.txt' | url }}">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="{{ config.site_name | e }}">
   <meta property="og:title" content="{{ share_title | e }}">
@@ -85,4 +89,22 @@
       </p>
     </div>
   {% endif %}
+{% endblock %}
+
+{#- "Copy": the plain text of the page, or the prompt beside the button. -#}
+{% block scripts %}
+  {{ super() }}
+  <script>
+    document.querySelectorAll(".book-copy").forEach(function (link) {
+      var words = link.textContent
+      link.addEventListener("click", function (event) {
+        event.preventDefault()
+        var text = link.dataset.copy ? Promise.resolve(document.getElementById(link.dataset.copy).textContent.trim())
+          : fetch(link.href).then(function (answer) { if (!answer.ok) throw answer.status; return answer.text() })
+        text.then(function (value) { return navigator.clipboard.writeText(value) })
+          .then(function () { link.textContent = "Copied"; setTimeout(function () { link.textContent = words }, 1500) })
+          .catch(function () { if (!link.dataset.copy) location.href = link.href })
+      })
+    })
+  </script>
 {% endblock %}

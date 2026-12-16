@@ -12,4 +12,8 @@ The people who made this book better. Being listed here means someone improved t
 
 The open review began in December 2026. This list starts with the first accepted change, and the first name could be yours: [Contribute to this book](contribute.md) explains how.
 
-To be listed, add one line here in the same pull request as your change: the name or pseudonym you want shown, and what you improved.
+To be listed, add one line here in the same pull request as your change: the name or pseudonym you want shown, what you improved and, if you like, the AI that helped you. For example:
+
+```text
+- **Your name or pseudonym** (link, if you like): corrected the immunity rule in Chapter 20, with Claude.
+```

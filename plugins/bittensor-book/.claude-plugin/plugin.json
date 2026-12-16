@@ -1,0 +1,9 @@
+{
+  "name": "bittensor-book",
+  "version": "1.0.0",
+  "description": "Answers questions about Bittensor, and helps you build on it, from the open book Bittensor from A to Z",
+  "author": { "name": "taogalaxy", "url": "https://taogalaxy.com" },
+  "homepage": "https://tao-galaxy.github.io/bittensor-a-to-z/use-with-ai/",
+  "repository": "https://github.com/tao-galaxy/bittensor-a-to-z",
+  "license": "CC-BY-4.0"
+}

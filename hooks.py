@@ -9,6 +9,8 @@
 - Tables with long text: each cell is given its column's name, so that on a
   phone book.css can show each row as a card instead of narrow columns.
 - robots.txt, pointing to the sitemap at the site's address (site_url).
+- For AI agents: llms.txt, the whole book in one file, and every page as plain
+  Markdown (scripts/agent_files.py), with the line of buttons that use them.
 
 The book's words are never changed: only metadata and markup are added.
 """
@@ -16,8 +18,10 @@ import html
 import re
 import sys
 from pathlib import Path
+from urllib.parse import quote
 
 sys.path.insert(0, str(Path(__file__).resolve().parent / "scripts"))
+import agent_files  # noqa: E402
 from book import BOOK, PAGES  # noqa: E402
 
 LEARN_LINE = re.compile(r"^\*\*What you will learn:\*\*\s*(.+)$", re.M)
@@ -143,12 +147,26 @@ def stackable(match):
     return f"<table data-stack>{head}</thead>{body}</table>"
 
 
+# Under each page's title. "Copy for your AI" needs the script in main.html;
+# without it, the link opens the same plain text.
+ASK = "Read {url}index.md, a page of the open book Bittensor from A to Z. The map of the whole book is {site}llms.txt. Then help me understand it, starting by asking what I want to know."
+AGENT_LINE = (
+    '<p class="book-agent">With your AI: <a class="book-copy" href="index.md">Copy this page</a> · '
+    '<a href="https://claude.ai/new?q={ask}">Ask Claude</a> · <a href="https://chatgpt.com/?q={ask}">Ask ChatGPT</a> · '
+    '<a href="../use-with-ai/">More</a></p>')
+
+
 def on_page_content(content, page, config, files):
-    return TABLE.sub(stackable, content)
+    content = TABLE.sub(stackable, content)
+    if page.file.src_uri == "index.md":
+        return content.replace("%%site%%", config["site_url"])
+    ask = quote(ASK.format(url=page.canonical_url, site=config["site_url"]))
+    return AGENT_LINE.format(ask=ask) + content
 
 
 def on_post_build(config):
-    """robots.txt, naming the sitemap at the site's address (site_url)."""
+    """robots.txt, naming the sitemap at the site's address (site_url), and the files for agents."""
     robots = f"User-agent: *\nAllow: /\n\nSitemap: {config['site_url']}sitemap.xml\n"
     (Path(config["site_dir"]) / "robots.txt").write_text(robots, encoding="utf-8")
+    agent_files.write(config["site_dir"], config["site_url"], config["extra"]["repository"])
 

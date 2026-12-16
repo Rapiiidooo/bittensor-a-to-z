@@ -9,5 +9,8 @@
 **Where I stand** (is this about your own subnet, company or investment? That's allowed, readers just need to know)
 
 
+**AI used** (which one, and what did you check yourself? This book was written with AI, so there is nothing to hide)
+
+
 **Name to show in Contributors** (optional: add your line to `docs/contributors.md`)
 
