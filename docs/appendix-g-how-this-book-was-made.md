@@ -2,7 +2,7 @@
 title: "Appendix G. How this book was made"
 ---
 
-This book was written by AI agents working under the direction of the taogalaxy team, who reviewed it by hand at each stage. This appendix explains how, so that you can judge how far to trust it.
+This book was written by AI agents working under the direction of the taogalaxy team, who reviewed it by hand at each stage. We are proud of that. This appendix explains how, so that you can judge how far to trust it, and reuse the method.
 
 **The tools.** The research and the writing were done with Claude, Anthropic's AI model, running in Claude Code, a program that lets the model read and write files, run commands and search the web. An AI **agent** here means one copy of the model given a single job: a written role, the files it may read, the file it must write, and a limit on web searches. One coordinating agent handed out the jobs, checked the results and wrote the chapters. A small monitoring program flagged any agent that read or wrote outside its job, or went over its budget, for the coordinator to look at.
 
@@ -16,4 +16,6 @@ This book was written by AI agents working under the direction of the taogalaxy 
 
 **The final checks.** Before publication, four more agents reviewed a frozen copy of the book. One was given no background at all and restated what it understood from sample chapters, to find terms used before they were explained. One read every passage about named people and projects for fairness. Two fact-checkers re-checked each chapter against the chain, the code and the reference document, and recomputed every worked example. Together they found 12 errors, 20 misleading statements and 18 smaller issues. All but one rounding point were corrected, and the corrections were reviewed by the taogalaxy team. After the reorganisation, another agent with no background read the new and moved sections; its points led to plainer wording on how participants are paid (Chapter 2) and more carefully supported verdicts in Chapter 31.
 
-**The limits.** AI models can be wrong with confidence, and AI reviewers can share the blind spots of the AI that wrote the text. The studies are not published. This is why every fact carries a note and a date, and why Appendix D shows how to check them yourself. If you find an error, write to allan@taogalaxy.com.
+**The limits.** AI models can be wrong with confidence, and AI reviewers can share the blind spots of the AI that wrote the text. The studies are not published. This is why every fact carries a note and a date, and why Appendix D shows how to check them yourself. It is also why the book is open.
+
+**The open review.** Agents and a small team made the first edition. From December 2026, anyone can correct it or improve it, by hand or with an AI of their own, through the same public process ([Contribute to this book](contribute.md)). The people who know a part of Bittensor from the inside will find what our reviewers could not, and every change, with the reason for it, stays visible in the book's public history.

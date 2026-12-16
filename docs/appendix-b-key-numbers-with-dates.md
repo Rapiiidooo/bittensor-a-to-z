@@ -13,7 +13,7 @@ All figures as of 16–18 November 2026 unless stated. They change; check them b
 | Next TAO halving | expected around late 2029 | 12 |
 | TAO price | $189.67 (down 29% over 30 days) | 12 |
 | Value of new TAO | about $683,000 a day; about $249 million a year | 12, 18 |
-| Number of subnets | 128, the maximum; all taken | 8 |
+| Number of subnets | 128, then the maximum; all taken. The limit was raised to 160 by 26 November 2026[^ts-limit] | 8, 23 |
 | Subnet registration cost | about 86 TAO paid (9–15 November); asking price about 136 TAO on 16 November | 8, 19 |
 | Protection of a new subnet | 60 days (432,000 blocks) | 8, 19 |
 | New subnet tokens per block | 1 per subnet (7,200 a day) | 15 |
@@ -42,3 +42,5 @@ All figures as of 16–18 November 2026 unless stated. They change; check them b
 | Subnets withholding all miners' pay | 25 | 15, 26 |
 | Subnet status (census, 18 November) | 59 active, 31 pivoting, 14 new, 13 dormant, 11 shells | 19, 24 |
 | Live software version | 490 on 16 November 2026 (491 the next day; 502 by 10 December) | 11 |
+
+[^ts-limit]: Chain storage `SubtensorModule.SubnetLimit` = 160, read through the Taostats RPC on 11 December 2026; Taostats subnet registrations (`/v1/subnets/registrations`), read 11 December 2026: subnets 129 to 136 registered from 26 November to 9 December 2026.

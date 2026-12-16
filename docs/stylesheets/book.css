@@ -539,11 +539,52 @@
   }
 }
 
-/* Under each book page: the PDF and "Report an error". */
+/* Under each page's title: use the page with an AI. */
+.md-typeset .book-agent {
+  font-size: 0.85em;
+  color: var(--tg-muted);
+  margin: -0.6em 0 1.8em;
+}
+
+/* On the landing page: two ways in, for a person and for an agent. */
+.book-doors {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(17rem, 100%), 1fr));
+  gap: 1rem;
+  margin: 1.5em 0;
+}
+
+.book-doors > div {
+  background: var(--tg-surface);
+  border: 1px solid var(--tg-border-strong);
+  border-radius: 10px;
+  padding: 0.2em 1.1em;
+}
+
+.md-typeset .book-prompt {
+  font-family: var(--md-code-font-family, monospace);
+  font-size: 0.8em;
+  overflow-wrap: anywhere;
+  color: var(--tg-muted);
+}
+
+/* On the landing page: the book is open. The orange edge marks it as the
+ * one thing to notice after the title. */
+.md-typeset .book-open {
+  border-left: 3px solid var(--tg-accent);
+  padding: 0.1em 0 0.1em 1em;
+  margin: 1.5em 0;
+}
+
+/* Under each book page: how to change it, and the PDF. */
 .md-typeset .book-after {
   margin-top: 2.5em;
   padding-top: 1em;
   border-top: 1px solid var(--tg-border);
   font-size: 0.85em;
   color: var(--tg-muted);
+}
+
+.md-typeset .book-after .md-button {
+  margin: 0.3em 0.3em 0.3em 0;
 }

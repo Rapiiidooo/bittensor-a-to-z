@@ -14,10 +14,19 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
           cache: pip
+      - name: Show the reviewer what to look at closely
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+        run: |
+          # The version already in the book, so a pull request can't change the check it goes through.
+          git show "$BASE:scripts/check_changes.py" > "$RUNNER_TEMP/check_changes.py" 2>/dev/null || cp scripts/check_changes.py "$RUNNER_TEMP/"
+          python "$RUNNER_TEMP/check_changes.py" "$BASE"
       - name: Check the text
         run: python scripts/check_text.py
       - run: pip install -r requirements.txt

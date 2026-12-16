@@ -29,7 +29,7 @@ A newcomer cannot be removed for a set period after registering, its **immunity*
 
 When a subnet is full and someone registers, someone must leave. The network removes the participant with the **lowest earnings** among those not immune. Two exceptions:
 
-- if removal would leave 10 or fewer unprotected slots, an immune participant can be removed instead;
+- if removal would leave fewer than 10 unprotected slots, an immune participant can be removed instead;[^code-prune]
 - the owner's own hotkey is never removed, and owners can protect up to 10 of their hotkeys this way (most protect one).[^docs-reg]
 
 Owners can also shrink their subnet, at most once every 30 days and never below 64 slots, which removes the lowest earners and renumbers the rest.[^docs-subnets]
@@ -76,3 +76,5 @@ Slot design shapes behaviour. Cheap slots and short immunity mean constant turno
 [^docs-validating]: Bittensor documentation, "Validating" guide (https://www.bittensor.com/docs/guides/validating); Learn Bittensor, "Weight copying in Bittensor" (https://guides.learnbittensor.org/learn/weight-copying-in-bittensor).
 
 [^code-mech]: Subtensor version 490, `subnets/mechanism.rs` (several competitions per subnet); chain storage read 16 November 2026.
+
+[^code-prune]: Subtensor version 490, `subnets/registration.rs`, `get_neuron_to_prune`: an unprotected participant is removed only if more than `MinNonImmuneUids` (10 by default) unprotected slots exist before the removal. Read 16 December 2026. https://github.com/RaoFoundation/subtensor/blob/v490/pallets/subtensor/src/subnets/registration.rs . The documentation page on the immunity period says "10 or fewer"; the code decides.

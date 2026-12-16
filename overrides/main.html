@@ -23,6 +23,10 @@
     {% set share_description = config.site_description %}
   {% endif %}
   {% set share_image = config.site_url ~ "assets/social-card.png" %}
+  {% if not page.is_homepage %}
+  <link rel="alternate" type="text/markdown" href="index.md">
+  {% endif %}
+  <link rel="describedby" type="text/markdown" href="{{ 'llms.txt' | url }}">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="{{ config.site_name | e }}">
   <meta property="og:title" content="{{ share_title | e }}">
@@ -59,22 +63,48 @@
     does not mention taogalaxy's products. -#}
 {% block announce %}
   Published by <a href="https://taogalaxy.com">taogalaxy</a><span class="book-banner-more">, which builds software for investors in Bittensor subnet tokens</span>.
+  <strong>An open book:</strong> <a href="{{ 'contribute/' | url }}">anyone can improve it</a>.
 {% endblock %}
 
 {#- Above each page's title, in orange, the part of the book it belongs to,
     as taogalaxy.com names a section above its title. Under every book page,
-    after its notes: the PDF and a way to report an error, with the page's
-    title as the email's subject. -#}
+    after its notes: how to change it. "Edit this page" opens GitHub's editor,
+    which offers a copy of the book to anyone without access to this one. The
+    preface is signed, so it can be reported on but not edited. -#}
 {% block content %}
   {% if page.parent %}
     <p class="book-part">{{ page.parent.title }}</p>
   {% endif %}
   {{ super() }}
   {% if not page.is_homepage %}
-    <p class="book-after">
-      <a href="{{ ('assets/' ~ config.extra.pdf) | url }}">Download the PDF</a>
-      ·
-      <a href="mailto:allan@taogalaxy.com?subject={{ ('Book Edition 1: ' ~ (page.title | striptags)) | urlencode }}">Report an error</a>
-    </p>
+    {% set repository = config.extra.repository %}
+    <div class="book-after">
+      <p><strong>This book is open.</strong> Is something here wrong, unclear or out of date? <a href="{{ 'contribute/' | url }}">You can fix it</a>.</p>
+      <p>
+        {% if page.file.src_uri != "preface.md" %}
+        <a class="md-button md-button--primary" href="{{ repository }}/edit/main/docs/{{ page.file.src_uri }}">Edit this page</a>
+        {% endif %}
+        <a class="md-button" href="{{ repository }}/issues/new?template=problem.yml&amp;page={{ (page.title | striptags) | urlencode }}">Report a problem</a>
+        <a class="md-button" href="{{ ('assets/' ~ config.extra.pdf) | url }}">Download the PDF</a>
+      </p>
+    </div>
   {% endif %}
+{% endblock %}
+
+{#- "Copy": the plain text of the page, or the prompt beside the button. -#}
+{% block scripts %}
+  {{ super() }}
+  <script>
+    document.querySelectorAll(".book-copy").forEach(function (link) {
+      var words = link.textContent
+      link.addEventListener("click", function (event) {
+        event.preventDefault()
+        var text = link.dataset.copy ? Promise.resolve(document.getElementById(link.dataset.copy).textContent.trim())
+          : fetch(link.href).then(function (answer) { if (!answer.ok) throw answer.status; return answer.text() })
+        text.then(function (value) { return navigator.clipboard.writeText(value) })
+          .then(function () { link.textContent = "Copied"; setTimeout(function () { link.textContent = words }, 1500) })
+          .catch(function () { if (!link.dataset.copy) location.href = link.href })
+      })
+    })
+  </script>
 {% endblock %}

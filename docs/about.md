@@ -6,13 +6,13 @@ title: "About this book"
 
 **Not advice.** This book explains a technology and its economy. It is not financial, investment, legal or tax advice. Subnet tokens are volatile and can lose most or all of their value, as several examples in this book show. Do your own research, and never put in money you cannot afford to lose.
 
-**Who published it, and their interest.** taogalaxy builds software for people who invest in Bittensor subnet tokens. This book does not recommend any subnet, token or strategy, and it does not mention taogalaxy's products.
+**Who published it, and their interest.** taogalaxy builds software for people who invest in Bittensor subnet tokens, and its founders plan to launch a subnet of their own. This book does not recommend any subnet, token or strategy, and it does not mention taogalaxy's products.
 
-**How it was made.** The book was researched and drafted with the help of AI (Claude, by Anthropic), from the chain's public records, its source code, the official documentation and public statements, and checked against the live chain. Every fact carries a numbered note giving its source, so you can check it yourself. Appendix G describes the method.
+**How it was made.** The book was researched and drafted with the help of AI (Claude, by Anthropic), from the chain's public records, its source code, the official documentation and public statements, and checked against the live chain. Every fact carries a numbered note giving its source, so you can check it yourself. Appendix G describes the method. Your own AI can read the book, and help you improve it: see [Use this book with your AI](use-with-ai.md).
 
-**Corrections.** If you find an error, write to allan@taogalaxy.com. Corrections will go into the next edition.
+**This book is open.** Anyone can correct it or improve it, and the rules are the same for everyone, including the people who started it. The next page, [Contribute to this book](contribute.md), explains how. An accepted change appears on the website within minutes, and in the PDF with the next edition. The people who helped are named in [Contributors](contributors.md).
 
-**Licence.** Edition 1, December 2026. © 2026 taogalaxy, published under the Creative Commons Attribution 4.0 licence (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/). You may copy, share and adapt this book, including for commercial use, as long as you credit taogalaxy and link to the original. Quotations from third parties remain the property of their authors.
+**Licence.** Edition 1, open review, December 2026. © 2026 taogalaxy and contributors, published under the Creative Commons Attribution 4.0 licence (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/). You may copy, share and adapt this book, including for commercial use, as long as you credit taogalaxy and link to the original. Quotations from third parties remain the property of their authors.
 
 ## How to read this book
 

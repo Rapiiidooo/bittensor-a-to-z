@@ -46,6 +46,10 @@ The comparison is not a race that one side must win. In this book's view, a usef
 
 The appendices collect what a reader needs to keep at hand: a glossary, the key numbers with their dates, the common misconceptions, how to check facts yourself, and the sources.
 
+### Over to you
+
+This book described Bittensor as it stood in November 2026. Parts of it will be out of date by the time you read them, and some may have been wrong from the start. If you know which, you know something the next reader needs. This book is open: [correct it, or improve it](contribute.md).
+
 [^census]: Census of all 128 subnets, made during the research for this book on 18 November 2026 from each subnet's code, documentation and on-chain identity, and a Taostats snapshot of the same day. Classifications are judgements. Not published.
 
 [^oro-blog]: ORO (subnet 15), "How we stop miners from abusing our incentive mechanism". https://oroagents.com/blog/how-we-stop-miners-from-abusing-our-incentive-mechanism
