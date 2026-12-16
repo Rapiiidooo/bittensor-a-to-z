@@ -1,12 +1,5 @@
 ---
 title: "Appendix G. How this book was made"
-slug: "appendix-g-how-this-book-was-made"
-order: 40
-part: "Appendices"
-prev: "appendix-f-key-resources-for-newcomers"
-next: null
-words: 672
-notes: 0
 ---
 
 This book was written by AI agents working under the direction of the taogalaxy team, who reviewed it by hand at each stage. This appendix explains how, so that you can judge how far to trust it.

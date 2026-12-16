@@ -1,15 +1,8 @@
 ---
 title: "Appendix E. Sources"
-slug: "appendix-e-sources"
-order: 38
-part: "Appendices"
-prev: "appendix-d-how-to-check-facts-yourself"
-next: "appendix-f-key-resources-for-newcomers"
-words: 468
-notes: 0
 ---
 
-The facts in this book come from a reference document on Bittensor compiled during the research for this book, checked against the live chain on 16–18 November 2026, and from studies made during the same research. Small numbers in the text point to the notes at the end of each page, which give the source of each fact, quote or figure. The main sources are described below.
+The facts in this book come from a reference document on Bittensor compiled during the research for this book, checked against the live chain on 16–18 November 2026, and from studies made during the same research. Small numbers in the text point to numbered notes, which give the source of each fact, quote or figure. The main sources are described below.
 
 **The chain and its code.**
 

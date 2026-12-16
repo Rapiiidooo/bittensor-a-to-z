@@ -1,12 +1,5 @@
 ---
 title: "Chapter 3. A day in the life of one subnet"
-slug: "chapter-03-a-day-in-the-life-of-one-subnet"
-order: 5
-part: "Part I. The big idea"
-prev: "chapter-02-the-idea-in-one-picture"
-next: "chapter-04-blockchains-tokens-wallets-and-keys-in-fifteen-minutes"
-words: 1542
-notes: 4
 ---
 
 **What you will learn:** how a subnet works in practice, by following one imaginary competition, WeatherNet, from morning to evening.

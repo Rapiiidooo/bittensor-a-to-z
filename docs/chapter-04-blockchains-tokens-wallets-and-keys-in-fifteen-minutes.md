@@ -1,12 +1,5 @@
 ---
 title: "Chapter 4. Blockchains, tokens, wallets and keys in fifteen minutes"
-slug: "chapter-04-blockchains-tokens-wallets-and-keys-in-fifteen-minutes"
-order: 6
-part: "Part II. The crypto you need"
-prev: "chapter-03-a-day-in-the-life-of-one-subnet"
-next: "chapter-05-miners"
-words: 1704
-notes: 11
 ---
 
 **What you will learn:** how Bittensor keeps track of who owns what, who writes that record, and how participants prove who they are.

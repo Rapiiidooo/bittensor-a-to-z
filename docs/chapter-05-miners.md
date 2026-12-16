@@ -1,12 +1,5 @@
 ---
 title: "Chapter 5. Miners"
-slug: "chapter-05-miners"
-order: 7
-part: "Part III. The participants"
-prev: "chapter-04-blockchains-tokens-wallets-and-keys-in-fifteen-minutes"
-next: "chapter-06-validators"
-words: 759
-notes: 1
 ---
 
 **What you will learn:** what miners do, how they get a place in a subnet, how they can lose it, and what drives them.
@@ -54,3 +47,4 @@ Miner pay is not always what the rules suggest. Some owners have routed part or 
 - The temptation to fool the scoring rule is permanent, which is why subnet design matters so much.
 
 [^ts-subnets]: Taostats, subnet data (each subnet's settings, emission, token split, registration prices), read 16 November 2026, blocks about 9,520,200 to 9,520,750, with chain storage read the same day.
+

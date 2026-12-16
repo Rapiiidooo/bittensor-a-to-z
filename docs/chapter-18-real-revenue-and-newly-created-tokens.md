@@ -1,12 +1,5 @@
 ---
 title: "Chapter 18. Real revenue and newly created tokens"
-slug: "chapter-18-real-revenue-and-newly-created-tokens"
-order: 20
-part: "Part IV. The money"
-prev: "chapter-17-following-the-money-weathernet-in-numbers"
-next: "chapter-19-the-life-of-a-subnet"
-words: 1359
-notes: 7
 ---
 
 **What you will learn:** how much customers really pay subnets, how that money reaches the tokens, and how it compares with what the network creates.

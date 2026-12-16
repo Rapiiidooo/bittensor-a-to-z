@@ -1,12 +1,5 @@
 ---
 title: "Chapter 20. Slots"
-slug: "chapter-20-slots"
-order: 22
-part: "Part V. Inside a subnet"
-prev: "chapter-19-the-life-of-a-subnet"
-next: "chapter-21-yuma-consensus-step-by-step"
-words: 868
-notes: 6
 ---
 
 **What you will learn:** what a slot is, how its price moves, who is protected, who gets removed, and how validator seats are allocated.

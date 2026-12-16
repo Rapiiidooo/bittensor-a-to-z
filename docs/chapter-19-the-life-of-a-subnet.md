@@ -1,12 +1,5 @@
 ---
 title: "Chapter 19. The life of a subnet"
-slug: "chapter-19-the-life-of-a-subnet"
-order: 21
-part: "Part V. Inside a subnet"
-prev: "chapter-18-real-revenue-and-newly-created-tokens"
-next: "chapter-20-slots"
-words: 1087
-notes: 8
 ---
 
 **What you will learn:** the stages a subnet goes through, from registration to removal, and what changes for it at each stage.

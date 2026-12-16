@@ -1,12 +1,5 @@
 ---
 title: "Appendix D. How to check facts yourself"
-slug: "appendix-d-how-to-check-facts-yourself"
-order: 37
-part: "Appendices"
-prev: "appendix-c-common-misconceptions"
-next: "appendix-e-sources"
-words: 333
-notes: 0
 ---
 
 Almost everything in this book can be checked by anyone, because the chain is public.

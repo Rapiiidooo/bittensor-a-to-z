@@ -1,12 +1,5 @@
 ---
 title: "Preface"
-slug: "preface"
-order: 1
-part: null
-prev: null
-next: "about"
-words: 405
-notes: 2
 ---
 
 I discovered Bittensor in October 2023, just after the "Revolution" upgrade opened the network to anyone who wanted to create a subnet.[^revolution] I arrived as a systematic cryptocurrency trader, and I will be honest: what caught my eye first was the price. TAO was worth about $50 at the start of that October and about $350 by December.[^tao-price] Three years later, I work on this ecosystem full time.

@@ -1,12 +1,5 @@
 ---
 title: "Appendix B. Key numbers, with dates"
-slug: "appendix-b-key-numbers-with-dates"
-order: 35
-part: "Appendices"
-prev: "appendix-a-glossary"
-next: "appendix-c-common-misconceptions"
-words: 565
-notes: 0
 ---
 
 All figures as of 16–18 November 2026 unless stated. They change; check them before relying on them.

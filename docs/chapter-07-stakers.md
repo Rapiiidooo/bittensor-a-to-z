@@ -1,12 +1,5 @@
 ---
 title: "Chapter 7. Stakers"
-slug: "chapter-07-stakers"
-order: 9
-part: "Part III. The participants"
-prev: "chapter-06-validators"
-next: "chapter-08-subnet-owners"
-words: 600
-notes: 2
 ---
 
 **What you will learn:** what staking is, why people do it, and what they risk.

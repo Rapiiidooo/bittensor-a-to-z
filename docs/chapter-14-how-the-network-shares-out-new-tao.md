@@ -1,12 +1,5 @@
 ---
 title: "Chapter 14. How the network shares out new TAO"
-slug: "chapter-14-how-the-network-shares-out-new-tao"
-order: 16
-part: "Part IV. The money"
-prev: "chapter-13-subnet-tokens-pools-and-prices"
-next: "chapter-15-how-a-subnet-splits-its-own-tokens"
-words: 1243
-notes: 5
 ---
 
 **What you will learn:** how the network decides each subnet's share of the 3,600 new TAO a day, and what that TAO does when it reaches the subnet's pool.

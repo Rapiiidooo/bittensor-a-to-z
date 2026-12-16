@@ -1,12 +1,5 @@
 ---
 title: "Appendix C. Common misconceptions"
-slug: "appendix-c-common-misconceptions"
-order: 36
-part: "Appendices"
-prev: "appendix-b-key-numbers-with-dates"
-next: "appendix-d-how-to-check-facts-yourself"
-words: 602
-notes: 0
 ---
 
 | Often said | In fact | Chapter |

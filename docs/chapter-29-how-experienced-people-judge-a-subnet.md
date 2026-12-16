@@ -1,12 +1,5 @@
 ---
 title: "Chapter 29. How experienced people judge a subnet"
-slug: "chapter-29-how-experienced-people-judge-a-subnet"
-order: 31
-part: "Part VII. Building on Bittensor"
-prev: "chapter-28-launching-a-subnet"
-next: "chapter-30-where-bittensor-is-heading"
-words: 1207
-notes: 16
 ---
 
 **What you will learn:** the questions that Bittensor's co-founder and experienced stakers ask of a subnet, and a checklist that combines them.
