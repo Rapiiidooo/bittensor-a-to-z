@@ -24,8 +24,8 @@ A subnet, one of Bittensor's competitions, starts from the other end. You descri
 It doesn't have to replace your team. Most companies would keep the product, the customers and the taste, and open up the part of the research where "better" can be measured. There are three ways to do it, from the lightest to the heaviest:
 
 1. **Buy what a subnet already makes.** Rent computing power or AI answers from one, as you would from any supplier.
-2. **Bring your problem to someone else's competition.** Apex (subnet 1) is built for this: an organisation arrives with a problem and a way to measure success, and miners compete to solve it.[^who-apex]
-3. **Launch your own subnet.** Score (subnet 44) sells computer vision to businesses, and its miners compete to build the models behind it, including in two competitions run on clients' own data.[^who-score] Registering a subnet cost about 100 TAO, or $19,000, in November 2026.[^ts-reg] That buys a place. The work starts after.
+2. **Bring your problem to someone else's competition.** One subnet is built for this (Apex: Subnet 1): an organisation arrives with a problem and a way to measure success, and miners compete to solve it.[^who-apex]
+3. **Launch your own subnet.** One company sells computer vision to businesses (Score: Subnet 44), and its miners compete to build the models behind it, including in two competitions run on clients' own data.[^who-score] Registering a subnet cost about 100 TAO, or $19,000, in November 2026.[^ts-reg] That buys a place. The work starts after.
 
 One question tells you whether this is for you: **can you write a test that a stranger can't cheat?** A faster program, a more accurate forecast, a model that makes fewer mistakes: those can be measured, again and again. If only your own taste can tell good from bad, or if the work has to stay secret, hire people.
 
@@ -33,21 +33,21 @@ One question tells you whether this is for you: **can you write a test that a st
 
 ### You have a skill
 
-Bittensor calls the people who compete *miners*, and most guides say they are developers. The word is far too small. What you need is to be good at something that can be scored. In December 2026, there were competitions for all of these people:[^who-skills]
+Bittensor calls the people who compete *miners*, and most guides say they are developers. The word is far too small. What you need is to be good at something that can be scored. As of December 2026, there is a competition for each of these people:[^who-skills]
 
-| If you are | There was a competition for |
+| If you are | There is a competition for |
 |---|---|
-| An AI researcher | Training AI models (Teutonic, subnet 3) |
-| A software engineer | Building agents that fix real code (Ridges, 62) |
-| A trader | Trading signals, scored on what they earn and lose (Vanta, 8) |
-| A geneticist | Finding mutations hidden in a genome (Minos, 107) |
-| A chemist | Searching for molecules that could become drugs (NOVA, 68) |
-| A mathematician | Proofs of open problems, checked by a machine (conjectures, 66) |
-| A chip designer | Designing processors and other circuits (ChipForge, 108) |
-| A roboticist | Teaching a drone to search for missing people (Swarm, 124) |
-| A meteorologist | Forecasting the weather (Zeus, 18) |
-| The owner of powerful graphics cards | Renting them out (Lium, 51) |
-| A YouTuber | Making videos for brands, scored on how people watch them (Bitcast, 93) |
+| An AI researcher | Training AI models (Teutonic: Subnet 3) |
+| A software engineer | Building agents that fix real code (Ridges: Subnet 62) |
+| A trader | Trading signals, scored on what they earn and lose (Vanta: Subnet 8) |
+| A geneticist | Finding mutations hidden in a genome (Minos: Subnet 107) |
+| A chemist | Searching for molecules that could become drugs (NOVA: Subnet 68) |
+| A mathematician | Proofs of open problems, checked by a machine (conjectures: Subnet 66) |
+| A chip designer | Designing processors and other circuits (ChipForge: Subnet 108) |
+| A roboticist | Teaching a drone to search for missing people (Swarm: Subnet 124) |
+| A meteorologist | Forecasting the weather (Zeus: Subnet 18) |
+| The owner of powerful graphics cards | Renting them out (Lium: Subnet 51) |
+| A YouTuber | Making videos for brands, scored on how people watch them (Bitcast: Subnet 93) |
 
 That last line isn't a mistake. And if your skill isn't in the table, the next competition may be the one you launch.
 
