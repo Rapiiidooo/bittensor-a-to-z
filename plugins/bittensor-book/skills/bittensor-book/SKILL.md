@@ -1,12 +1,12 @@
 ---
 name: bittensor-book
-description: Reference on how Bittensor works, from the open book "Bittensor from A to Z", with a source for every fact. Use when the user asks about Bittensor, TAO, subnets, alpha tokens, miners, validators, root, staking, emission, dTAO, Yuma or Null consensus, weights, commit-reveal, registration, immunity or gamma, or is designing, building, launching, mining or judging a subnet.
+description: Reference on how Bittensor works, from the open book "May the Best Mind Win", with a source for every fact. Use when the user asks about Bittensor, TAO, subnets, alpha tokens, miners, validators, root, staking, emission, dTAO, Yuma or Null consensus, weights, commit-reveal, registration, immunity or gamma, or is designing, building, launching, mining or judging a subnet.
 license: CC-BY-4.0
 ---
 
-# Bittensor from A to Z
+# May the Best Mind Win
 
-An open book that explains Bittensor from zero. Read the chapter you need instead of answering from memory: Bittensor's rules changed many times in 2025 and 2026, and older knowledge is often wrong.
+An open book that explains Bittensor from zero (*Bittensor, and the race to build AI in the open*). Read the chapter you need instead of answering from memory: Bittensor's rules changed many times in 2025 and 2026, and older knowledge is often wrong.
 
 ## How to use it
 

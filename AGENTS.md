@@ -1,6 +1,6 @@
 # Instructions for agents
 
-This repository is *Bittensor from A to Z*, an open book written by people and AI agents together. Agents are welcome here, as readers and as contributors. A person is responsible for every change.
+This repository is *May the Best Mind Win*, an open book written by people and AI agents together. Agents are welcome here, as readers and as contributors. A person is responsible for every change.
 
 **Only want to read the book?** Start from `https://tao-galaxy.github.io/bittensor-a-to-z/llms.txt`, or from `book/book.json` and `docs/` here.
 

@@ -1,5 +1,5 @@
 ---
-title: "Preface: No CV needed"
+title: "Preface"
 ---
 
 There is a network on the internet that pays strangers. In 2026 alone, it created about $755 million worth of tokens to pay them.[^issued-2026]
@@ -42,7 +42,7 @@ So is this a new way to organise human work, or an elaborate machine for printin
 
 You should know where your author stands, so here it is: I absolutely believe in Bittensor. Who will control artificial intelligence is one of the biggest and most pressing problems of our time, and Bittensor is, in my view, the best attempt anyone has made at solving it. If I turn out to be wrong, I will own it.
 
-In March 2026, at least seventy participants trained an AI model together over the internet, through Bittensor. Nobody had picked them. There was no list to be on and no interview to pass. On a standard test of knowledge, their model did about as well as the one Meta had released less than three years earlier, trained the usual way, inside its own walls.[^covenant-72b]
+In March 2026, a team on Bittensor published a large AI model that at least seventy participants had trained together over the internet. Nobody had picked them. There was no list to be on and no interview to pass. On a standard test of knowledge, their model did about as well as the one Meta had released less than three years earlier, trained the usual way, inside its own walls.[^covenant-72b]
 
 The team behind it is the one that walked out a month later. The model is still there for anyone to download, and so is the proof that it can be done. Jack Clark, one of the founders of Anthropic, called it "a meaningful win". He also said it was "a long way from the frontier". It is. What excites me is the direction.[^clark]
 

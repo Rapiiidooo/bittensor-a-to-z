@@ -1,8 +1,8 @@
-# Bittensor from A to Z
+# May the Best Mind Win
 
-**A free, open book that explains Bittensor from zero, to readers who know nothing about it and nothing about crypto.**
+**Bittensor, and the race to build AI in the open.** A free, open book that explains Bittensor from zero, to readers who know nothing about it and nothing about crypto.
 
-**[Read it online](https://tao-galaxy.github.io/bittensor-a-to-z/)** · [Download the PDF](docs/assets/Bittensor-A-to-Z-Edition-1.pdf) · **[Contribute](CONTRIBUTING.md)**
+**[Read it online](https://tao-galaxy.github.io/bittensor-a-to-z/)** · [Download the PDF](docs/assets/May-the-Best-Mind-Win-Edition-1.pdf) · **[Contribute](CONTRIBUTING.md)**
 
 > **Status: Edition 1, in open review.** We are looking for people who know a part of Bittensor well to read the chapter about it and correct it, before the public launch. Everyone whose change is accepted can be named in the book.
 
@@ -36,7 +36,7 @@ People and AI agents wrote this book together, and yours is welcome to read it a
 
 **Before you start**
 
-- [Preface: No CV needed](docs/preface.md)
+- [Preface](docs/preface.md)
 - [Who this book is for](docs/who-this-book-is-for.md)
 - [About this book](docs/about.md)
 - [Contribute to this book](docs/contribute.md)
@@ -114,7 +114,7 @@ Allan started it, directing AI agents that researched and drafted the first edit
 
 ## Licence
 
-The book (text, cover and PDF) is © 2026 taogalaxy and contributors, under [CC BY 4.0](LICENSE): share it, translate it and adapt it, with credit. Quotations from third parties remain the property of their authors. The code is under [MIT](LICENSE-CODE). The fonts are Geist and Geist Mono, under the SIL Open Font Licence (`docs/assets/fonts/LICENSE-Geist.txt`), and part of DejaVu Sans Mono, under its own free licence (`docs/assets/fonts/LICENSE-DejaVu.txt`). taogalaxy's name and logo are not covered by these licences.
+The book (text, cover and PDF) is © 2026 taogalaxy and contributors, under [CC BY 4.0](LICENSE): share it, translate it and adapt it, with credit. Quotations from third parties remain the property of their authors. The code is under [MIT](LICENSE-CODE). The fonts are Geist and Geist Mono, and Source Serif 4 in the PDF, all under the SIL Open Font Licence (`docs/assets/fonts/LICENSE-Geist.txt`, `scripts/pdf/fonts/LICENSE-SourceSerif4.txt`), and part of DejaVu Sans Mono, under its own free licence (`docs/assets/fonts/LICENSE-DejaVu.txt`). taogalaxy's name and logo are not covered by these licences.
 
 ---
 
@@ -131,7 +131,7 @@ The book (text, cover and PDF) is © 2026 taogalaxy and contributors, under [CC 
 | `overrides/partials/header.html` | The theme's top bar with taogalaxy's logo, linking to taogalaxy.com |
 | `docs/stylesheets/book.css` | The look: taogalaxy.com's colours and fonts, reading width and size, diagrams |
 | `scripts/check_text.py` | Checks the text: titles, source notes, page list. Runs first, on every pull request |
-| `scripts/build_pdf.py` | Builds the PDF from the same pages as the site |
+| `scripts/build_pdf.py`, `scripts/pdf/` | Builds the PDF from the same pages as the site: its layout (`book.css`) and its typeface |
 | `scripts/check_changes.py` | Lists, for the reviewer, each new site, command and change to a file that agents follow |
 | `scripts/agent_files.py` | Writes `llms.txt`, `llms-full.txt` and each page as plain Markdown, beside the site |
 | `AGENTS.md`, `.claude/skills/` | What an agent that wants to improve the book should know and do |

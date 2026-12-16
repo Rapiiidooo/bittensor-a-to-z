@@ -10,7 +10,7 @@ Give it this:
 
 ```text
 Read https://tao-galaxy.github.io/bittensor-a-to-z/llms.txt, the map of the
-open book Bittensor from A to Z. Use the book to answer my questions about
+open book May the Best Mind Win. Use the book to answer my questions about
 Bittensor, and tell me which chapter each answer comes from.
 ```
 

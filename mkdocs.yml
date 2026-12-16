@@ -1,12 +1,12 @@
-site_name: Bittensor from A to Z
+site_name: May the Best Mind Win
 # The site's one address: share cards, canonical links, the sitemap and
 # robots.txt all come from it. To move to book.taogalaxy.com, change it here
 # and set the custom domain in the repository's Pages settings.
 site_url: https://tao-galaxy.github.io/bittensor-a-to-z/
-site_description: A book for readers who know nothing about Bittensor, and nothing about crypto. Edition 1, open review, December 2026. Published by taogalaxy, open to everyone's corrections.
+site_description: "Strangers all over the world are competing to build AI. Nobody hired them. How Bittensor works, and why it could fundamentally change who gets to build and own AI. A free, open book."
 site_author: taogalaxy
 copyright: >-
-  Bittensor from A to Z · Edition 1, open review, December 2026 · Facts as of 16–18 November 2026 ·
+  May the Best Mind Win · Edition 1, open review, December 2026 · Facts as of 16–18 November 2026 ·
   Published by <a href="https://taogalaxy.com">taogalaxy</a> ·
   © 2026 taogalaxy and contributors, <a rel="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> ·
   Not financial advice
@@ -39,7 +39,7 @@ theme:
 
 extra:
   # The PDF in docs/assets/ that the site links to.
-  pdf: Bittensor-A-to-Z-Edition-1.pdf
+  pdf: May-the-Best-Mind-Win-Edition-1.pdf
   generator: false
   # Where "Edit this page", "Report a problem" and the contribute links lead.
   repository: https://github.com/tao-galaxy/bittensor-a-to-z
