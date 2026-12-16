@@ -37,6 +37,7 @@ People and AI agents wrote this book together, and yours is welcome to read it a
 **Before you start**
 
 - [Preface: No CV needed](docs/preface.md)
+- [Who this book is for](docs/who-this-book-is-for.md)
 - [About this book](docs/about.md)
 - [Contribute to this book](docs/contribute.md)
 - [Use this book with your AI](docs/use-with-ai.md)
@@ -142,8 +143,7 @@ The book (text, cover and PDF) is © 2026 taogalaxy and contributors, under [CC 
 
 The text is edited here, in `docs/`, and nowhere else. Every pull request is
 built and checked; merging one publishes it on the site. `main` accepts changes
-only through a pull request approved by someone other than its author; Chapter 23
-needs two approvals, and the preface is changed only by its author.
+only through a pull request, and Allan decides what goes in.
 
 ## Publishing a new edition
 

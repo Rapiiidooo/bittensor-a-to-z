@@ -13,7 +13,7 @@ Anyone can improve this book, and everyone goes through the same process: a pull
 
 **The rules.** Every fact has a source and a date. Plain words, for a reader who knows nothing about crypto. Say if the passage is about your own subnet, company or investment. AI is welcome, and you are responsible for what you send. One subject per pull request. No promotion, no price predictions.
 
-**What happens next.** Automatic checks run, and a founder of taogalaxy answers, within two days if we can. If we refuse a change, we say why on the pull request. Once merged, your change is on the site within minutes.
+**What happens next.** Automatic checks run, and Allan, who started the book, answers, within two days if he can. If he refuses a change, he says why on the pull request. Once merged, your change is on the site within minutes.
 
 **Credit.** Add your name or pseudonym to [`docs/contributors.md`](docs/contributors.md) in the same pull request.
 

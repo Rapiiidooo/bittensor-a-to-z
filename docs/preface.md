@@ -34,9 +34,27 @@ In July 2024, thieves stole about $8 million using a poisoned copy of Bittensor'
 
 And people cheat, constantly and with real talent. They copy each other. They enter the same answer under many names. They find the hole in your test before you do.
 
-Then there is the money. The customer revenue that can be found for its subnets adds up to about $54 million a year.[^taopill] Compare that with the number at the top of this page. For now, Bittensor mostly pays people in hope.
+Then there is the money. The customer revenue that can be found for its subnets adds up to about $54 million a year.[^taopill] Compare that with the number at the top of this page.
 
-So is this a new way to organise human work, or an elaborate machine for printing money? I have bet my career on the first. I can't prove it to you, and you should be suspicious of anyone who says they can.
+So is this a new way to organise human work, or an elaborate machine for printing money? I believe it is the first. I have bet my career on it.
+
+### Why I believe in Bittensor
+
+You should know where your author stands, so here it is: I absolutely believe in Bittensor. Who will control artificial intelligence is one of the biggest and most pressing problems of our time, and Bittensor is, in my view, the best attempt anyone has made at solving it. If I turn out to be wrong, I will own it.
+
+In March 2026, at least seventy participants trained an AI model together over the internet, through Bittensor. Nobody had picked them. There was no list to be on and no interview to pass. On a standard test of knowledge, their model did about as well as the one Meta had released less than three years earlier, trained the usual way, inside its own walls.[^covenant-72b]
+
+The team behind it is the one that walked out a month later. The model is still there for anyone to download, and so is the proof that it can be done. Jack Clark, one of the founders of Anthropic, called it "a meaningful win". He also said it was "a long way from the frontier". It is. What excites me is the direction.[^clark]
+
+People use what gets built here. Researchers from Harvard and the University of Chicago, working with the team of one subnet, Chutes, studied a year of its traffic: 6.1 billion requests, from 315,000 users.[^chutes-year] I doubt many of them know what a subnet is. I like that.
+
+And you don't have to care about crypto to see why this matters. This year the Pope wrote about who controls data and computing power: "When such power is concentrated in the hands of a few, it tends to become opaque and evade public oversight."[^pope] Yann LeCun, one of the scientists who made modern AI possible, said that keeping AI under lock and key would be "as if only 3 companies in the world could print books and newspapers".[^lecun] Even the head of OpenAI warns that "we could end up in a world with too much concentration of power".[^altman] None of them was talking about Bittensor, and none of them was asking for a blockchain. They were describing the problem. Bittensor is the solution I am betting on.
+
+Here is what I believe. Talent is everywhere, and the doors are in a few cities. Somewhere there is a student who could improve the way machines think, and who will never get a visa, an interview or a reply. Give that student a task, a fair score and a way to be paid, and nobody has to be convinced to let them in. Do it a thousand times over, and intelligence becomes something people everywhere build, and own a part of, instead of something they rent.
+
+The head of Epoch AI, a research institute that measures these things, doesn't expect networks like this to catch up with the giants this decade.[^epoch] Maybe so. I am not betting on a date. I am betting that a competition open to everyone will find the people that closed labs never meet, and that in the end this counts for more than a head start.
+
+That is my conviction, and I won't hide it behind a neutral tone. The chapters are a different matter. There, I have tried to be as neutral as I can, and to give you everything you need to disagree with me.
 
 ### Don't trust me
 
@@ -63,3 +81,17 @@ So check. Every fact in this book has a numbered source. When you find a mistake
 [^hackernoon]: HackerNoon, "Bittensor Cleans House: Inactive Subnets To No Longer Get Weekly Emissions Says Const", 8 July 2026. https://hackernoon.com/bittensor-cleans-house-inactive-subnets-to-no-longer-get-weekly-emissions-says-const
 
 [^taopill]: taopill.ai (Unsupervised Capital), company revenue (self-reported by teams, not verified) and subnet revenue (buybacks), data through 15 November 2026, read 16 November 2026. https://taopill.ai
+
+[^covenant-72b]: Covenant AI, "Covenant-72B" (technical report, March 2026, https://arxiv.org/html/2603.08163v2): 72 billion parameters, trained on subnet 3; at least 70 different participants over the run, at most 20 at a time, each with at least eight data-centre graphics cards; no approved list of participants. MMLU, a test of general knowledge: 67.1, against 65.6 for Meta's LLaMA-2-70B, released in July 2023. The scores are the team's own; we found no independent re-test. The model was still public on Hugging Face (1Covenant/Covenant-72B) on 16 December 2026.
+
+[^clark]: Jack Clark, Import AI 449, 16 March 2026, read 16 December 2026. https://jack-clark.net/2026/03/16/importai-449-llms-training-other-llms-72b-distributed-training-run-computer-vision-is-harder-than-generative-text/
+
+[^chutes-year]: William Nixon and others, "A Year in LLM Serving: Workload Evolution, Caching and Load-Balancing" (July 2026, https://arxiv.org/abs/2608.13573), read 16 December 2026: 6.12 billion requests from 314,970 users over twelve months. Two of its five authors work for Chutes (subnet 64). The paper calls the company "CompanyX"; its public dataset names Chutes. Users are not all paying customers.
+
+[^pope]: Leo XIV, encyclical *Magnifica Humanitas*, paragraph 95, 15 May 2026, read 16 December 2026. https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html
+
+[^lecun]: Yann LeCun on X, 5 December 2026. He runs an AI company and advises a project that trains open models. https://x.com/ylecun/status/2129226970374234555
+
+[^altman]: Sam Altman on X, 14 September 2026. https://x.com/sama/status/2099352016988614852
+
+[^epoch]: Jaime Sevilla, "How far can decentralized training over the internet scale?", Epoch AI, 29 December 2025: "we won't see decentralized training runs catch up to the frontier of training in scale this decade". He also sees room for such networks to grow 30 to 3,000 times. https://epoch.ai/gradient-updates/how-far-can-decentralized-training-over-the-internet-scale

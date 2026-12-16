@@ -53,7 +53,7 @@ def main() -> int:
     for file in (name for name in changed if name == "docs/preface.md"):
         note("Signed text", "only its author changes the preface")
     for file in (name for name in changed if name.startswith("docs/chapter-23-")):
-        note("Two approvals", "this chapter names people and tells the story of conflicts")
+        note("Names people", "this chapter tells the story of conflicts: check that each claim about a person has strong sources")
 
     report = ["## What to look at closely", ""]
     if notes:
