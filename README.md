@@ -114,7 +114,7 @@ Allan started it, directing AI agents that researched and drafted the first edit
 
 ## Licence
 
-The book (text, cover and PDF) is © 2026 taogalaxy and contributors, under [CC BY 4.0](LICENSE): share it, translate it and adapt it, with credit. Quotations from third parties remain the property of their authors. The code is under [MIT](LICENSE-CODE). The fonts are Geist and Geist Mono, under the SIL Open Font Licence (`docs/assets/fonts/LICENSE-Geist.txt`), and part of DejaVu Sans Mono, under its own free licence (`docs/assets/fonts/LICENSE-DejaVu.txt`). taogalaxy's name and logo are not covered by these licences.
+The book (text, cover and PDF) is © 2026 taogalaxy and contributors, under [CC BY 4.0](LICENSE): share it, translate it and adapt it, with credit. Quotations from third parties remain the property of their authors. The code is under [MIT](LICENSE-CODE). The fonts are Geist and Geist Mono, and Source Serif 4 in the PDF, all under the SIL Open Font Licence (`docs/assets/fonts/LICENSE-Geist.txt`, `scripts/pdf/fonts/LICENSE-SourceSerif4.txt`), and part of DejaVu Sans Mono, under its own free licence (`docs/assets/fonts/LICENSE-DejaVu.txt`). taogalaxy's name and logo are not covered by these licences.
 
 ---
 
@@ -131,7 +131,7 @@ The book (text, cover and PDF) is © 2026 taogalaxy and contributors, under [CC 
 | `overrides/partials/header.html` | The theme's top bar with taogalaxy's logo, linking to taogalaxy.com |
 | `docs/stylesheets/book.css` | The look: taogalaxy.com's colours and fonts, reading width and size, diagrams |
 | `scripts/check_text.py` | Checks the text: titles, source notes, page list. Runs first, on every pull request |
-| `scripts/build_pdf.py` | Builds the PDF from the same pages as the site |
+| `scripts/build_pdf.py`, `scripts/pdf/` | Builds the PDF from the same pages as the site: its layout (`book.css`) and its typeface |
 | `scripts/check_changes.py` | Lists, for the reviewer, each new site, command and change to a file that agents follow |
 | `scripts/agent_files.py` | Writes `llms.txt`, `llms-full.txt` and each page as plain Markdown, beside the site |
 | `AGENTS.md`, `.claude/skills/` | What an agent that wants to improve the book should know and do |
