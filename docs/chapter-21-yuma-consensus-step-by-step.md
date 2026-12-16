@@ -1,12 +1,5 @@
 ---
 title: "Chapter 21. Yuma Consensus, step by step"
-slug: "chapter-21-yuma-consensus-step-by-step"
-order: 23
-part: "Part V. Inside a subnet"
-prev: "chapter-20-slots"
-next: "chapter-22-the-owners-toolbox"
-words: 1072
-notes: 4
 ---
 
 **What you will learn:** exactly how a subnet turns validators' scores into miners' and validators' pay, why a dishonest validator gains little, and the variants subnets use.

@@ -1,12 +1,5 @@
 ---
 title: "Chapter 23. How Bittensor got here: rule changes and crises"
-slug: "chapter-23-how-bittensor-got-here-rule-changes-and-crises"
-order: 25
-part: "Part VI. From theory to reality"
-prev: "chapter-22-the-owners-toolbox"
-next: "chapter-24-a-map-of-todays-subnets"
-words: 2717
-notes: 43
 ---
 
 **What you will learn:** how Bittensor's rules have changed since 2020, the main conflicts and crises in its history, and what they have in common.

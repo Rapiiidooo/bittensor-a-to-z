@@ -1,12 +1,5 @@
 ---
 title: "Chapter 8. Subnet owners"
-slug: "chapter-08-subnet-owners"
-order: 10
-part: "Part III. The participants"
-prev: "chapter-07-stakers"
-next: "chapter-09-root"
-words: 865
-notes: 8
 ---
 
 **What you will learn:** how someone creates a subnet, what an owner controls, how owners are paid, and what can make them lose their subnet.

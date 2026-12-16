@@ -1,12 +1,5 @@
 ---
 title: "Chapter 17. Following the money: WeatherNet in numbers"
-slug: "chapter-17-following-the-money-weathernet-in-numbers"
-order: 19
-part: "Part IV. The money"
-prev: "chapter-16-what-staking-earns"
-next: "chapter-18-real-revenue-and-newly-created-tokens"
-words: 1011
-notes: 0
 ---
 
 **What you will learn:** how all the flows of Part IV fit together, followed through one day of WeatherNet, and what holds a subnet token's price up.

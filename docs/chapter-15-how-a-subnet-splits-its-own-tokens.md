@@ -1,12 +1,5 @@
 ---
 title: "Chapter 15. How a subnet splits its own tokens"
-slug: "chapter-15-how-a-subnet-splits-its-own-tokens"
-order: 17
-part: "Part IV. The money"
-prev: "chapter-14-how-the-network-shares-out-new-tao"
-next: "chapter-16-what-staking-earns"
-words: 1150
-notes: 6
 ---
 
 **What you will learn:** how many new tokens each subnet creates, how they are divided between miners, validators, owner and root, and what the owner can change.

@@ -19,18 +19,16 @@ It fails (exit code 1) and lists every problem if any of these is wrong:
     page has no slot left unfilled.
 """
 import html as html_text
-import json
 import re
 import sys
 from pathlib import Path
 from urllib.parse import unquote, urljoin, urlparse
 
-ROOT = Path(__file__).resolve().parent.parent
+from book import PAGES, ROOT, Page
+
 SITE = ROOT / "site"
-DOCS = ROOT / "docs"
 # The address in mkdocs.yml, which the share tags and the sitemap must use.
 SITE_URL = re.search(r"^site_url:\s*(\S+)", (ROOT / "mkdocs.yml").read_text(encoding="utf-8"), re.M).group(1)
-MANIFEST = json.loads((ROOT / "book" / "manifest.json").read_text(encoding="utf-8"))
 
 FENCE = re.compile(r"^```.*?^```", re.M | re.S)
 BARE_URL = re.compile(r"(?<!\]\()https?://[^\s)]+")
@@ -55,14 +53,15 @@ def source_counts(markdown: str) -> dict:
     return {"diagrams": diagrams, "tables": tables, "items": items, "urls": urls}
 
 
-def check_page(slug: str, notes: int, problems: list[str]) -> None:
+def check_page(page: Page, problems: list[str]) -> None:
+    slug, notes = page.slug, len(page.references)
     path = SITE / slug / "index.html"
     if not path.is_file():
         problems.append(f"{slug}: not built")
         return
     html = path.read_text(encoding="utf-8")
     article = article_of(html)
-    want = source_counts((DOCS / f"{slug}.md").read_text(encoding="utf-8"))
+    want = source_counts(page.source)
 
     note_items = len(re.findall(r'<li id="fn:', article))
     back_links = len(re.findall(r'class="footnote-backref"', article))
@@ -124,23 +123,22 @@ def check_every_page(path: Path, problems: list[str]) -> None:
 
 def main() -> int:
     problems: list[str] = []
-    pages = MANIFEST["pages"]
 
-    for page in pages:
-        check_page(page["slug"], page["notes"], problems)
-    for path in [SITE / "index.html"] + [SITE / p["slug"] / "index.html" for p in pages]:
+    for page in PAGES:
+        check_page(page, problems)
+    for path in [SITE / "index.html"] + [SITE / page.slug / "index.html" for page in PAGES]:
         if path.is_file():
             check_every_page(path, problems)
 
     landing = (SITE / "index.html").read_text(encoding="utf-8")
     if '"@type": "Book"' not in landing:
         problems.append("index.html: no schema.org Book data")
-    for page in pages:
-        if f'href="{page["slug"]}/"' not in landing:
-            problems.append(f"index.html: the contents do not link to {page['slug']}")
+    for page in PAGES:
+        if f'href="{page.slug}/"' not in landing:
+            problems.append(f"index.html: the contents do not link to {page.slug}")
 
     sitemap = (SITE / "sitemap.xml").read_text(encoding="utf-8")
-    expected = {SITE_URL} | {urljoin(SITE_URL, f"{p['slug']}/") for p in pages}
+    expected = {SITE_URL} | {urljoin(SITE_URL, f"{page.slug}/") for page in PAGES}
     listed = set(re.findall(r"<loc>([^<]+)</loc>", sitemap))
     if listed != expected:
         problems.append(
@@ -151,13 +149,13 @@ def main() -> int:
     if not robots.exists() or f"Sitemap: {SITE_URL}sitemap.xml" not in robots.read_text(encoding="utf-8"):
         problems.append(f"robots.txt: does not name {SITE_URL}sitemap.xml")
 
-    total_notes = sum(p["notes"] for p in pages)
+    total_notes = sum(len(page.references) for page in PAGES)
     if problems:
         print(f"{len(problems)} problems:")
         for problem in problems:
             print(f"  - {problem}")
         return 1
-    print(f"Site checked: {len(pages) + 1} pages, {total_notes} notes, sitemap complete.")
+    print(f"Site checked: {len(PAGES) + 1} pages, {total_notes} notes, sitemap complete.")
     return 0
 
 

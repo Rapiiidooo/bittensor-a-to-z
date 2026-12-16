@@ -7,7 +7,7 @@ hide:
 ---
 
 <!-- The slots between double percent signs are filled by hooks.py from
-book/manifest.json and the About page. The words outside them are the site's own. -->
+book/book.json and the About page. The words outside them are the site's own. -->
 
 <div class="book-hero" markdown>
 

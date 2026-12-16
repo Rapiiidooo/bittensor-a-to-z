@@ -1,12 +1,5 @@
 ---
 title: "Chapter 22. The owner's toolbox"
-slug: "chapter-22-the-owners-toolbox"
-order: 24
-part: "Part V. Inside a subnet"
-prev: "chapter-21-yuma-consensus-step-by-step"
-next: "chapter-23-how-bittensor-got-here-rule-changes-and-crises"
-words: 1243
-notes: 6
 ---
 
 **What you will learn:** what an owner can change, what they cannot, and the most important design choices they face.

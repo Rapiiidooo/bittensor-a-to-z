@@ -1,12 +1,5 @@
 ---
 title: "About this book"
-slug: "about"
-order: 2
-part: null
-prev: "preface"
-next: "chapter-01-why-bittensor-exists"
-words: 666
-notes: 0
 ---
 
 **What it is.** A guide to how Bittensor works, for readers who start from nothing. It describes the network as it stood on 16–18 November 2026; wherever a figure can change, its date is given. Bittensor's rules change often, so later editions will follow.
@@ -35,7 +28,7 @@ It is built in seven parts and a conclusion, each answering a question raised by
 - **Part VI, from theory to reality,** looks at how Bittensor has actually fared: how its rules changed and the crises along the way, what today's subnets do, and what makes them succeed or fail.
 - **Part VII, building on Bittensor,** is for readers who want to design and launch a subnet.
 - **The conclusion** looks at where Bittensor is heading and what it still has to prove.
-- **The appendices** collect a glossary, the key numbers with their dates, common misconceptions, how to check facts yourself, and the sources. They end with a list of key resources for newcomers, with what each one is for, and an account of how the book was made. On this website, the numbered notes at the end of each page give the source of each fact.
+- **The appendices** collect a glossary, the key numbers with their dates, common misconceptions, how to check facts yourself, and the sources. They end with a list of key resources for newcomers, with what each one is for, and an account of how the book was made. Numbered notes give the source of each fact: at the end of each page on the website, and at the end of the book in the PDF.
 
 Bittensor changes quickly. Unless a date is given, facts and figures in this book describe the network as of 16–18 November 2026.
 

@@ -1,12 +1,5 @@
 ---
 title: "Chapter 26. Why subnets fail"
-slug: "chapter-26-why-subnets-fail"
-order: 28
-part: "Part VI. From theory to reality"
-prev: "chapter-25-what-successful-subnets-have-in-common"
-next: "chapter-27-designing-an-incentive-mechanism"
-words: 1224
-notes: 12
 ---
 
 **What you will learn:** the common ways subnets lose their value or their place, with real cases.

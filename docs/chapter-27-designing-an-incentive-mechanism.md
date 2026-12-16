@@ -1,12 +1,5 @@
 ---
 title: "Chapter 27. Designing an incentive mechanism"
-slug: "chapter-27-designing-an-incentive-mechanism"
-order: 29
-part: "Part VII. Building on Bittensor"
-prev: "chapter-26-why-subnets-fail"
-next: "chapter-28-launching-a-subnet"
-words: 1649
-notes: 5
 ---
 
 **What you will learn:** what an incentive mechanism is, the decisions that make one work, and how real subnets have made them.

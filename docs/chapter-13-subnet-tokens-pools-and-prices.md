@@ -1,12 +1,5 @@
 ---
 title: "Chapter 13. Subnet tokens, pools and prices"
-slug: "chapter-13-subnet-tokens-pools-and-prices"
-order: 15
-part: "Part IV. The money"
-prev: "chapter-12-where-tao-comes-from"
-next: "chapter-14-how-the-network-shares-out-new-tao"
-words: 1085
-notes: 3
 ---
 
 **What you will learn:** what a subnet's token is for, how its market works, how its price is set, and what happens when people stake and unstake.

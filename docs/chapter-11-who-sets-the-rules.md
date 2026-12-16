@@ -1,12 +1,5 @@
 ---
 title: "Chapter 11. Who sets the rules"
-slug: "chapter-11-who-sets-the-rules"
-order: 13
-part: "Part III. The participants"
-prev: "chapter-10-customers"
-next: "chapter-12-where-tao-comes-from"
-words: 751
-notes: 8
 ---
 
 **What you will learn:** who writes and changes Bittensor's rules, what powers they hold, and how often the rules change.

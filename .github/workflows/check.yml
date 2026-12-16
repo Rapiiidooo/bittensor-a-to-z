@@ -1,0 +1,31 @@
+# Checks every pull request, from anyone, the way publish.yml does before
+# publishing. It only reads the repository: no secrets, nothing is published.
+name: Check
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: Text, site and PDF
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Check the text
+        run: python scripts/check_text.py
+      - run: pip install -r requirements.txt
+      - name: Build the site
+        run: mkdocs build --strict
+      - name: Check the site
+        run: python scripts/check_site.py
+      - name: Build the PDF
+        run: |
+          sudo apt-get install -y -qq poppler-utils > /dev/null
+          python scripts/build_pdf.py "$RUNNER_TEMP/book.pdf"

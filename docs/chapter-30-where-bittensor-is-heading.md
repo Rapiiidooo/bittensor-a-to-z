@@ -1,12 +1,5 @@
 ---
 title: "Chapter 30. Where Bittensor is heading"
-slug: "chapter-30-where-bittensor-is-heading"
-order: 32
-part: "Conclusion"
-prev: "chapter-29-how-experienced-people-judge-a-subnet"
-next: "chapter-31-what-bittensor-still-has-to-prove"
-words: 827
-notes: 9
 ---
 
 **What you will learn:** what has been announced or proposed, the trends of 2026, and the questions that will decide whether Bittensor's bet pays off.

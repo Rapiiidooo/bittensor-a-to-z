@@ -1,12 +1,5 @@
 ---
 title: "Appendix F. Key resources for newcomers"
-slug: "appendix-f-key-resources-for-newcomers"
-order: 39
-part: "Appendices"
-prev: "appendix-e-sources"
-next: "appendix-g-how-this-book-was-made"
-words: 826
-notes: 0
 ---
 
 These are the places worth knowing when you start. Each was checked and working on 11 December 2026. The right column says what to be careful about: no single source is complete or always up to date, and on a network that changes this often, the live chain is the final word.

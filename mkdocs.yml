@@ -11,7 +11,7 @@ copyright: >-
   © 2026 taogalaxy, <a rel="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> ·
   Not financial advice
 
-# The menu is built from book/manifest.json by hooks.py.
+# The menu is built from book/book.json by hooks.py.
 hooks:
   - hooks.py
 

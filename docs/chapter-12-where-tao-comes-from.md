@@ -1,12 +1,5 @@
 ---
 title: "Chapter 12. Where TAO comes from"
-slug: "chapter-12-where-tao-comes-from"
-order: 14
-part: "Part IV. The money"
-prev: "chapter-11-who-sets-the-rules"
-next: "chapter-13-subnet-tokens-pools-and-prices"
-words: 650
-notes: 4
 ---
 
 **What you will learn:** how new TAO is created, why there will never be more than 21 million, and where every new TAO goes.

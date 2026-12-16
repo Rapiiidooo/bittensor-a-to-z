@@ -1,12 +1,5 @@
 ---
 title: "Chapter 9. Root"
-slug: "chapter-09-root"
-order: 11
-part: "Part III. The participants"
-prev: "chapter-08-subnet-owners"
-next: "chapter-10-customers"
-words: 1023
-notes: 11
 ---
 
 **What you will learn:** what root is, why people stake there, and how root takes a share of every subnet.

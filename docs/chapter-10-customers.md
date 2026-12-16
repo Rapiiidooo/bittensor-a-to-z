@@ -1,12 +1,5 @@
 ---
 title: "Chapter 10. Customers"
-slug: "chapter-10-customers"
-order: 12
-part: "Part III. The participants"
-prev: "chapter-09-root"
-next: "chapter-11-who-sets-the-rules"
-words: 587
-notes: 4
 ---
 
 **What you will learn:** who pays real money for what subnets produce, how that money can reach the token, and why this matters.

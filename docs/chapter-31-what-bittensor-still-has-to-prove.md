@@ -1,12 +1,5 @@
 ---
 title: "Chapter 31. What Bittensor still has to prove"
-slug: "chapter-31-what-bittensor-still-has-to-prove"
-order: 33
-part: "Conclusion"
-prev: "chapter-30-where-bittensor-is-heading"
-next: "appendix-a-glossary"
-words: 1155
-notes: 11
 ---
 
 **What you will learn:** how far Bittensor's bet had got by November 2026, measured against the three problems set out in Chapter 1, and how it compares with the way leading AI is built today.

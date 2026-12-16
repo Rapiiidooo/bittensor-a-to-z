@@ -1,12 +1,5 @@
 ---
 title: "Chapter 2. The idea in one picture"
-slug: "chapter-02-the-idea-in-one-picture"
-order: 4
-part: "Part I. The big idea"
-prev: "chapter-01-why-bittensor-exists"
-next: "chapter-03-a-day-in-the-life-of-one-subnet"
-words: 1827
-notes: 4
 ---
 
 **What you will learn:** what a subnet is, the five words you need for the rest of Part I (subnet, miner, validator, owner and token), and why competition sits at every level of Bittensor.

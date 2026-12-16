@@ -1,12 +1,5 @@
 ---
 title: "Chapter 1. Why Bittensor exists"
-slug: "chapter-01-why-bittensor-exists"
-order: 3
-part: "Part I. The big idea"
-prev: "about"
-next: "chapter-02-the-idea-in-one-picture"
-words: 1005
-notes: 0
 ---
 
 **What you will learn:** what problem Bittensor tries to solve, the bet it makes to solve it, and why that bet is interesting.

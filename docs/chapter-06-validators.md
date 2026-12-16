@@ -1,12 +1,5 @@
 ---
 title: "Chapter 6. Validators"
-slug: "chapter-06-validators"
-order: 8
-part: "Part III. The participants"
-prev: "chapter-05-miners"
-next: "chapter-07-stakers"
-words: 719
-notes: 2
 ---
 
 **What you will learn:** what validators do, who gets to be one, why their influence depends on stake, and how they are paid.

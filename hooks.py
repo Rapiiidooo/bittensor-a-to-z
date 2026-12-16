@@ -1,9 +1,9 @@
-"""MkDocs hooks: the book's structure comes from book/manifest.json alone.
+"""MkDocs hooks: the book's structure comes from book/book.json alone.
 
 - The menu: About, each Part with its chapters, then the Appendices, in the
-  manifest's order. Nothing about the order is written in mkdocs.yml.
+  order of book.json. Nothing about the order is written in mkdocs.yml.
 - The landing page (docs/index.md): its %%...%% slots are filled from the
-  manifest and the About page, so a new edition updates them with no edit.
+  book.json and the About page, so a new edition updates them with no edit.
 - Each page's description for search engines and shared links: its "What you
   will learn" line, or its first paragraph when it has none (About, appendices).
 - Tables with long text: each cell is given its column's name, so that on a
@@ -13,13 +13,12 @@
 The book's words are never changed: only metadata and markup are added.
 """
 import html
-import json
 import re
+import sys
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent
-MANIFEST = json.loads((ROOT / "book" / "manifest.json").read_text(encoding="utf-8"))
-PAGES = MANIFEST["pages"]
+sys.path.insert(0, str(Path(__file__).resolve().parent / "scripts"))
+from book import BOOK, PAGES  # noqa: E402
 
 LEARN_LINE = re.compile(r"^\*\*What you will learn:\*\*\s*(.+)$", re.M)
 DESCRIPTION_LIMIT = 300
@@ -33,8 +32,8 @@ STACK_ABOVE = 40
 def on_config(config):
     nav = [{"Home": "index.md"}]
     for page in PAGES:
-        entry = {page["title"]: f"{page['slug']}.md"}
-        part = page["part"]
+        entry = {page.title: f"{page.slug}.md"}
+        part = page.part
         if part is None:
             nav.append(entry)
         elif isinstance(nav[-1], dict) and part in nav[-1] and isinstance(nav[-1][part], list):
@@ -83,34 +82,30 @@ def description_of(markdown: str) -> str:
 
 
 def contents() -> str:
+    title = {page.slug: page.title for page in PAGES}
     lines = ["## Contents", ""]
-    part = "start"
-    for page in PAGES:
-        if page["part"] != part:
-            part = page["part"]
-            if part is not None:
-                lines += ["", f"### {part}", ""]
-                intro = MANIFEST["part_intros"].get(part)
-                if intro:
-                    lines += [intro, ""]
-        lines.append(f"- [{page['title']}]({page['slug']}.md)")
+    for part in BOOK["parts"]:
+        if part["title"]:
+            lines += ["", f"### {part['title']}", ""]
+            if part.get("intro"):
+                lines += [part["intro"], ""]
+        lines += [f"- [{title[slug]}]({slug}.md)" for slug in part["pages"]]
     return "\n".join(lines)
 
 
 def about_paragraph() -> str:
-    about = next(p for p in PAGES if p["slug"] == "about")
-    text = (ROOT / "docs" / f"{about['slug']}.md").read_text(encoding="utf-8")
-    return without_bold_label(first_paragraph(text))
+    about = next(page for page in PAGES if page.slug == "about")
+    return without_bold_label(first_paragraph(about.text))
 
 
 def on_page_markdown(markdown, page, config, files):
     if page.file.src_uri == "index.md":
-        first_chapter = next(p for p in PAGES if p["part"] is not None)
+        first_chapter = next(page for page in PAGES if page.part)
         slots = {
-            "%%subtitle%%": MANIFEST["subtitle"],
-            "%%edition%%": f"{MANIFEST['edition']}. Facts as of {MANIFEST['facts_as_of']}.",
+            "%%subtitle%%": BOOK["subtitle"],
+            "%%edition%%": f"{BOOK['edition']}. Facts as of {BOOK['facts_as_of']}.",
             "%%about%%": about_paragraph(),
-            "%%first_chapter%%": f"{first_chapter['slug']}.md",
+            "%%first_chapter%%": f"{first_chapter.slug}.md",
             "%%pdf%%": f"assets/{config['extra']['pdf']}",
             "%%contents%%": contents(),
         }
