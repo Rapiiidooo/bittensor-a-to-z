@@ -20,7 +20,7 @@ The settings an owner can change include:
 | Setting | What it controls |
 |---|---|
 | Number of slots | How many miners and validators can take part (Chapter 20) |
-| Slot price rules and deposit | How fast the slot price rises and falls; what share is a deposit |
+| Slot price rules and deposit | The slot price's floor and ceiling, and how fast it rises and falls; what share is a deposit |
 | Immunity | How long newcomers are protected |
 | Round length (tempo) | How often pay is calculated (360 blocks on 124 subnets) |
 | Commit-reveal | Whether weights are hidden until the round ends |

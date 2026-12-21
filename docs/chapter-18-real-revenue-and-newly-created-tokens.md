@@ -66,7 +66,7 @@ The largest subnets by reported revenue in November 2026 (Lium, Targon, Engy) we
 
 ### A misconception to avoid
 
-*"Registration fees and owner burns are subnet revenue."* They are not. Registration fees are recycled, and an owner who routes miners' pay to their own keys is withholding newly created tokens, which are burned or recycled. Neither is money paid by customers. Revenue is customer money, and on the chain it shows up only as buybacks or gamma purchases.
+*"Registration fees and owner burns are subnet revenue."* They are not. Registration fees buy the subnet's own tokens, which are recycled (Chapter 5), and an owner who routes miners' pay to their own keys is withholding newly created tokens, which are burned or recycled. Neither is money paid by customers. Revenue is customer money, and on the chain it shows up only as buybacks or gamma purchases.
 
 ### Summary
 

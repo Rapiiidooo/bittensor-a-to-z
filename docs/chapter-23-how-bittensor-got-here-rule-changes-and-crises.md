@@ -29,7 +29,7 @@ The table lists the changes that matter most for understanding today's network. 
 | 19 October 2026 | Owner-set split ("eTAO") | Each owner chooses, within limits, how the subnet's new tokens are divided (Chapter 15).[^bt-etao] |
 | 9 November 2026 | Gamma switched on | Anyone can give up a subnet's tokens for credits to pay for its services (Chapter 10).[^bt-gamma] |
 
-Two changes have no clear date. Registration once required solving a computing puzzle ("proof of work", as in Bitcoin) and is now bought with a TAO fee, which is recycled; and a **Senate** of the largest root validators, which could veto proposals, has been removed from the software.[^docs-validating]
+Two changes have no clear date. Registration once required solving a computing puzzle ("proof of work", as in Bitcoin) and is now bought with a TAO fee (Chapter 5); and a **Senate** of the largest root validators, which could veto proposals, has been removed from the software.[^docs-validating]
 
 The rules kept moving after this book's snapshot. By 26 November 2026 the administrators had raised the limit on subnets from 128 to 160, and new subnets were being registered under numbers 129 and up.[^ts-limit] On 16 December, 139 subnets existed, and 135 of them had started.[^ts-open] On 3 December an upgrade let gamma credits be transferred between wallets, and on 10 December another added a lending module, switched off for now.[^bt-releases]
 

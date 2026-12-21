@@ -12,9 +12,9 @@ What all miners share is their position: they are competitors. They are paid acc
 
 ### Getting a slot
 
-Each subnet has a fixed number of places, called **slots**. In November 2026, 116 of the 128 subnets had 256 slots each.[^ts-subnets] Every slot is identified by a number, its **UID**, and is held by one hotkey (Chapter 4).
+Each subnet has a limited number of places, called **slots**. The owner sets that number: from 64 to 256, or up to 2,500 on a subnet that uses Null consensus (Chapter 21).[^code-owner-slots] In November 2026, 116 of the 128 subnets had 256 slots each.[^ts-subnets] Every slot is identified by a number, its **UID**, and is held by one hotkey (Chapter 4).
 
-To take a slot, a miner pays a **registration fee** in TAO. The fee floats with demand: each registration makes the next one more expensive, and the price then decays back down over time. On 16 November 2026 it ranged from 0.0005 TAO to 3.16 TAO depending on the subnet, with a median of about 0.022 TAO.[^ts-subnets] This fee is not paid to anyone: it is recycled, that is, returned to the pool of tokens yet to be created (Chapter 12).
+To take a slot, a miner pays a **registration fee** in TAO. The fee floats with demand: each registration makes the next one more expensive, and the price then decays back down over time. The owner sets the limits it moves between: a floor, always below 1 TAO, and a ceiling, always above 0.1 TAO.[^code-owner-slots] On 16 November 2026 it ranged from 0.0005 TAO to 3.16 TAO depending on the subnet, with a median of about 0.022 TAO.[^ts-subnets] This fee is not paid to anyone. The TAO buys the subnet's own tokens from its market, where the TAO stays (Chapter 13), and the tokens it buys are recycled, that is, returned to the pool of tokens yet to be created (Chapter 12).[^code-registration]
 
 ### Losing a slot
 
@@ -41,10 +41,13 @@ Miner pay is not always what the rules suggest. Some owners have routed part or 
 ### Summary
 
 - A miner does whatever work a subnet asks for and is paid according to how that work scores against other miners.
-- A miner takes a **slot** (identified by a **UID**) by paying a floating registration fee; most subnets have 256 slots.
+- A miner takes a **slot** (identified by a **UID**) by paying a floating registration fee; most subnets have 256 slots, and the owner sets both the number and the fee's limits.
 - New miners are protected for an **immunity** period; afterwards, on a full subnet, the lowest earner is replaced by the next newcomer.
 - Miners weigh expected pay, which depends on their score and on the token's value, against their costs.
 - The temptation to fool the scoring rule is permanent, which is why subnet design matters so much.
 
 [^ts-subnets]: Taostats, subnet data (each subnet's settings, emission, token split, registration prices), read 16 November 2026, blocks about 9,520,200 to 9,520,750, with chain storage read the same day.
 
+[^code-owner-slots]: Subtensor version 600, `pallets/admin-utils/src/lib.rs`, `sudo_set_max_allowed_uids`, `sudo_set_min_burn` and `sudo_set_max_burn` (open to the subnet's owner), https://github.com/RaoFoundation/subtensor/blob/v600/pallets/admin-utils/src/lib.rs , and `subnets/mechanism.rs`, `epoch_uid_budget` (256 slots, or 2,500 under Null consensus); chain storage `MinAllowedUids` (64, the default, on every subnet), read 21 December 2026, block 9,770,526.
+
+[^code-registration]: Subtensor version 490, `pallets/subtensor/src/subnets/collateral.rs`, `pay_registration`, and version 600, `pay_registration_with_result` (the fee buys the subnet's tokens from its pool, and the tokens bought are taken off the subnet's issued total, except the part held as a deposit), https://github.com/RaoFoundation/subtensor/blob/v600/pallets/subtensor/src/subnets/collateral.rs . Read 21 December 2026. The documentation says that the TAO itself is recycled; the code decides.

@@ -12,10 +12,11 @@ In November 2026, 116 subnets had 256 slots, four had 64, and eight had between 
 
 ### The price of a slot
 
-Taking a slot costs a registration fee in TAO. The fee is recycled (Chapter 12), and it floats with demand:
+Taking a slot costs a registration fee in TAO. The fee buys the subnet's own tokens, which are recycled (Chapter 5), and it floats with demand:
 
 - each registration multiplies the price, by 1.26 on most subnets;
-- the price then halves every 360 blocks (72 minutes) on most subnets.[^ts-subnets]
+- the price then halves every 360 blocks (72 minutes) on most subnets;[^ts-subnets]
+- it never leaves the floor and the ceiling that the owner has set (Chapter 5).
 
 So the price stays low when few people register and climbs quickly during a rush: ten registrations in quick succession make the next one about ten times dearer. In November 2026, slot prices ranged from 0.0005 to 3.16 TAO, with a median of 0.022 TAO, about four dollars.[^ts-subnets]
 

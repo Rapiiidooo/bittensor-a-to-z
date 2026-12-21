@@ -80,7 +80,7 @@ And without your key, nobody can sign anything on your behalf.
 
 Most actions on the chain carry a small fee. Two details are worth knowing now.
 
-- **Ordinary transaction fees are recycled,** not paid to block producers: they are returned to the pool of tokens yet to be created.[^docs-fees]
+- **Ordinary transaction fees are destroyed,** not paid to block producers. In November 2026 they were recycled, that is, returned to the pool of tokens yet to be created;[^docs-fees] since an upgrade in December 2026 they are burned, that is, gone for good (Chapter 12).
 - **Buying or selling a subnet's token** costs a small swap fee, about 0.05% of the amount in November 2026.[^docs-pools] Some actions, such as sending scores, carry no fee at all.
 
 ### How people actually use Bittensor
