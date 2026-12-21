@@ -13,7 +13,7 @@ Everything in this chapter is either a proposal, not yet live in November 2026, 
 | Sharing new TAO partly by money arriving from outside Bittensor | Announced by Const for "early 2027"; not in the code[^keynote] |
 | Full decentralisation within about 18 months: more validator competition, two-way markets, conviction-weighted voting, changes to emission | Reported by Crypto Briefing in June 2026 as Const's plan; the text itself was not found; not live[^cryptobriefing] |
 | Block production opened to stakers (Proof of Stake) | Planned "within roughly the next year"[^docs-chain] |
-| Borrowing and lending against subnet tokens, letting traders bet on prices falling as well as rising | A proposal in code review since October 2026, not merged[^pr-3268] |
+| Borrowing and lending against subnet tokens, letting traders bet on prices falling as well as rising | A proposal in code review in November 2026.[^pr-3268] Partly live since 15 December 2026: shorts, then buying longs, were switched on (Chapter 7); loans of TAO against tokens were still off on 21 December[^code-lending] |
 | A dollar price for TAO taken from a basket of stablecoins, for gamma | Proposed[^docs-gamma] |
 | First halving of subnet tokens | Expected around 2028 for the oldest subnets |
 | Second halving of TAO, to 0.25 per block | Expected around late 2029 |
@@ -52,7 +52,7 @@ A year after launch, Clara's WeatherNet faces the same questions in miniature. H
 
 ### Summary
 
-- Proposed, not live in November 2026: TAO shared partly by outside money (early 2027), full decentralisation within about 18 months, staker-run block production, lending on subnet tokens.
+- Proposed, not live in November 2026: TAO shared partly by outside money (early 2027), full decentralisation within about 18 months, staker-run block production, lending on subnet tokens (partly live since December 2026).
 - 2026 trends: more levers for owners, more price-driven and concentrated sharing of TAO, more administrator switches.
 - Five questions to watch: revenue against new tokens, gamma growth, independent validators, decentralised control, and customers for intelligence subnets.
 
@@ -73,3 +73,5 @@ A year after launch, Clara's WeatherNet faces the same questions in miniature. H
 [^x-20261112]: Const on X, 12 November 2026. https://x.com/const_reborn/status/2120878685876047892
 
 [^ts-gamma]: Chain events `GammaMinted` and `GammaSpent` and gamma storage, read through Taostats on 16 and 17 November 2026; subtensor version 490, `subnets/gamma.rs`.
+
+[^code-lending]: Bittensor release notes, version 503 (the lending module: shorts, loans of TAO, and buying longs, each with its own switch), https://www.bittensor.com/releases/v503-upgrade ; documentation, "open-short" (https://www.bittensor.com/docs/tx/open-short) and "open-buy-long" (https://www.bittensor.com/docs/tx/open-buy-long); chain, version 506 live on 15 December 2026 from block 9,729,425, and storage of the `Lending` module: shorts on by block 9,729,834 the same day; shorts and buying longs on, loans of TAO off, 106 open positions and a longest duration of 2,628,000 blocks, read 21 December 2026, blocks 9,770,526 and 9,770,571.

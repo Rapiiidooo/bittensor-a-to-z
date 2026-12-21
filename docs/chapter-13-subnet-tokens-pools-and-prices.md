@@ -48,10 +48,12 @@ Each trade pays a small fee, about 0.05% in November 2026, which goes to the app
 
 ### Where a pool's first funds come from
 
-When an owner registers a subnet, the TAO they pay becomes the starting content of the pool's TAO drawer (Chapter 8). The owner does not receive tokens in exchange. From then on the pool changes in only two ways:
+When an owner registers a subnet, the TAO they pay becomes the starting content of the pool's TAO drawer (Chapter 8). The owner does not receive tokens in exchange. From then on the pool changes in four ways, the last two since December 2026:
 
 - **trades**, as people buy and sell;
-- **the network's own additions**, as new TAO and new tokens arrive (Chapter 14).
+- **the network's own additions**, as new TAO and new tokens arrive (Chapter 14);
+- **loans**, when a trader's buying long (Chapter 7) borrows TAO from the pool, and repays it, in TAO or in tokens, when it ends;[^code-lending]
+- **a yearly tax**: every block, the chain destroys the same tiny fraction of what each drawer holds, at a rate of 18% a year on 21 December 2026. The price does not move, but the pool becomes shallower unless new funds arrive.[^code-pooltax]
 
 No outside party can deposit funds to deepen a pool, as is common on other crypto exchanges.[^docs-pools]
 
@@ -77,7 +79,7 @@ On 16 November 2026, the tokens of all 128 subnets were worth a combined 4.87 mi
 - Each token trades in one **pool** run by the chain, holding TAO and the subnet's tokens. The price is, in essence, the ratio between them.
 - Every purchase raises the price and every sale lowers it; large trades in small pools suffer **slippage**.
 - Staking is a purchase from the pool; unstaking is a sale. Each trade pays about 0.05%.
-- A pool starts with the owner's registration TAO and changes only through trades and the network's own additions.
+- A pool starts with the owner's registration TAO and changes through trades, the network's own additions and, since December 2026, loans and a yearly tax.
 - If a subnet is removed, its pool's TAO is shared among its holders, often at well below the last price.
 
 [^docs-pools]: Bittensor documentation, "Money" (https://www.bittensor.com/docs/concepts/money), "Staking pools" (https://www.bittensor.com/docs/concepts/staking-pools) and "Advanced" (https://www.bittensor.com/docs/concepts/advanced); the 0.05% fee was confirmed by simulating a swap on the chain on 17 November 2026.
@@ -85,3 +87,7 @@ On 16 November 2026, the tokens of all 128 subnets were worth a combined 4.87 mi
 [^docs-subnets]: Bittensor documentation, "Subnets" guide (https://www.bittensor.com/docs/guides/subnets) (registration, removal and dissolution, crowdloans and leases, trimming).
 
 [^ts-pools]: Taostats, subnet pool data (token prices, market values, trading volume), read 16 November 2026, block about 9,520,300.
+
+[^code-lending]: Bittensor release notes, version 503 (the lending module: shorts, loans of TAO, and buying longs, each with its own switch), https://www.bittensor.com/releases/v503-upgrade ; documentation, "open-short" (https://www.bittensor.com/docs/tx/open-short) and "open-buy-long" (https://www.bittensor.com/docs/tx/open-buy-long); chain, version 506 live on 15 December 2026 from block 9,729,425, and storage of the `Lending` module: shorts on by block 9,729,834 the same day; shorts and buying longs on, loans of TAO off, 106 open positions and a longest duration of 2,628,000 blocks, read 21 December 2026, blocks 9,770,526 and 9,770,571.
+
+[^code-pooltax]: Subtensor version 600, `pallets/subtensor/src/coinbase/pool_liquidity_tax.rs` (each block, every pool except root's loses the same fraction of its TAO and of its tokens, and nothing is paid to anyone), https://github.com/RaoFoundation/subtensor/blob/v600/pallets/subtensor/src/coinbase/pool_liquidity_tax.rs ; chain storage `PoolLiquidityTaxBps` (1,800, that is, 18% a year), read 21 December 2026, block 9,770,526.

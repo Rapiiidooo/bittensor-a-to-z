@@ -15,6 +15,7 @@ Each term is followed by the chapter where it is explained.
 | Bonds | A validator's running record of the miners it backed, used to pay it | 21 |
 | Burn | Destroying tokens for good | 12 |
 | Buyback | A company spending revenue on its subnet's token | 10, 18 |
+| Buying long | Borrowing TAO from a subnet's pool to buy more of its token, against a deposit | 7 |
 | Chain buy | The network spending a subnet's share of new TAO on its token | 14 |
 | Children (child keys) | Hotkeys to which a validator lends part of its stake weight | 20 |
 | Claim (on new TAO) | A subnet's average price, reduced if its owner withholds miners' pay; it sets the subnet's share of new TAO | 14 |
@@ -60,6 +61,7 @@ Each term is followed by the chapter where it is explained.
 | Rug pull | Crypto slang for founders who sell their tokens and leave buyers holding a token that collapses | 19, 23, 26 |
 | Safe mode | A restricted state in which the chain keeps producing blocks but refuses ordinary transactions; used during the July 2024 theft | 4, 23 |
 | Sandbox | A sealed environment in which validators run miners' code | 27 |
+| Short | A bet, against a deposit, that a subnet token's price will fall | 7 |
 | Slippage | The price moving against you while you trade | 13 |
 | Slot (UID) | One of a subnet's numbered places | 5, 20 |
 | Stake weight | A hotkey's subnet tokens plus 0.18 × its root TAO | 20 |

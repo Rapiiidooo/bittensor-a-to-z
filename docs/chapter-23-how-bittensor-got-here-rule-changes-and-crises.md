@@ -31,7 +31,7 @@ The table lists the changes that matter most for understanding today's network. 
 
 Two changes have no clear date. Registration once required solving a computing puzzle ("proof of work", as in Bitcoin) and is now bought with a TAO fee, which is recycled; and a **Senate** of the largest root validators, which could veto proposals, has been removed from the software.[^docs-validating]
 
-The rules kept moving after this book's snapshot. By 26 November 2026 the administrators had raised the limit on subnets from 128 to 160, and new subnets were being registered under numbers 129 and up.[^ts-limit] On 16 December, 139 subnets existed, and 135 of them had started.[^ts-open] On 3 December an upgrade let gamma credits be transferred between wallets, and on 10 December another added a lending module, switched off for now.[^bt-releases]
+The rules kept moving after this book's snapshot. By 26 November 2026 the administrators had raised the limit on subnets from 128 to 160, and new subnets were being registered under numbers 129 and up.[^ts-limit] On 16 December, 139 subnets existed, and 135 of them had started.[^ts-open] On 3 December an upgrade let gamma credits be transferred between wallets.[^bt-releases] On 15 December another added a lending module, and bets on a falling price, called shorts, were switched on the same day (Chapter 7).[^code-lending]
 
 ### Conflicts and crises
 
@@ -90,7 +90,7 @@ For anyone choosing a subnet to stake in, work for or build on, these episodes s
 ### Summary
 
 - The biggest rule changes since 2023: open subnet registration (2023), subnet tokens (2025), the halving (2025), sharing by price and the gate, Root Reborn, conviction and the owner-set split (2026).
-- The rules kept moving after November 2026: the limit on subnets rose to 160, gamma credits became transferable, and a lending module was added, switched off for now.
+- The rules kept moving after November 2026: the limit on subnets rose to 160, gamma credits became transferable, and a lending module went live.
 - Bittensor's crises, from the 2024 key theft to Covenant's exit and the mass switch-offs of 2026, mostly turned on who holds power over the rules and the money.
 - The largest, Covenant's exit in April 2026, showed that an owner could sell out and leave; conviction ownership was the answer.
 - Before staking in, working for or building on a subnet, check whether its TAO has ever been switched off, whether its owner withholds miners' pay, what the owner's wallets hold and sell, and whether the owner key has asked to move.
@@ -182,3 +182,5 @@ For anyone choosing a subnet to stake in, work for or build on, these episodes s
 [^gitlab]: GitLab, "GitLab uncovers Bittensor theft campaign via PyPI", 6 August 2025. https://about.gitlab.com/blog/gitlab-uncovers-bittensor-theft-campaign-via-pypi
 
 [^ts-open]: Chain storage read through the Taostats RPC on 16 December 2026, block 9,735,719: `NetworksAdded` (139 subnets, root not counted), `FirstEmissionBlockNumber` and `SubnetAlphaOutEmission` (135 started and issuing their token; subnets 109, 134, 138 and 139 had not started).
+
+[^code-lending]: Bittensor release notes, version 503 (the lending module: shorts, loans of TAO, and buying longs, each with its own switch), https://www.bittensor.com/releases/v503-upgrade ; documentation, "open-short" (https://www.bittensor.com/docs/tx/open-short) and "open-buy-long" (https://www.bittensor.com/docs/tx/open-buy-long); chain, version 506 live on 15 December 2026 from block 9,729,425, and storage of the `Lending` module: shorts on by block 9,729,834 the same day; shorts and buying longs on, loans of TAO off, 106 open positions and a longest duration of 2,628,000 blocks, read 21 December 2026, blocks 9,770,526 and 9,770,571.
