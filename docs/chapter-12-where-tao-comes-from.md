@@ -20,6 +20,8 @@ There will never be more than 21 million TAO. To approach that limit without rea
 
 By 16 November 2026 about 11.73 million TAO had been issued,[^ts-net] so the first halving had already happened: emission had fallen from 1 TAO per block to 0.5. At 3,600 TAO a day, the next halving, to 0.25 TAO per block, would come around late 2029.[^calc]
 
+Each subnet's own token has halvings too, on the same pattern but counted on that token's supply, not on TAO's (Chapter 15).
+
 ### Recycled and burned
 
 Two words describe tokens that leave circulation, and they mean different things.

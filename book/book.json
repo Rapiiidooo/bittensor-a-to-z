@@ -20,7 +20,7 @@
     {
       "title": "Part I. The big idea",
       "line": "What Bittensor is, in plain words, through one competition and one day.",
-      "intro": "Part I has three chapters. The first explains the problem in artificial intelligence that Bittensor was built to solve, the bet it makes to solve it, and why that bet is interesting. The second explains what a subnet is and gives the whole idea in one picture. The third follows one imaginary competition through a single day. By the end of Part I you will know what Bittensor is, what happens inside it, and why people take part, without any technical vocabulary beyond five words: *subnet*, *miner*, *validator*, *owner* and *token*.",
+      "intro": "Part I has three chapters. The first explains the problem in artificial intelligence that Bittensor was built to solve, the bet it makes to solve it, and why that bet is interesting. The second explains what a subnet is and gives the whole idea in one picture. The third follows one imaginary competition through a single day. By the end of Part I you will know what Bittensor is, what happens inside it, and why people take part, without any technical vocabulary beyond six words: *subnet*, *miner*, *validator*, *owner*, *staker* and *token*.",
       "pages": [
         "chapter-01-why-bittensor-exists",
         "chapter-02-the-idea-in-one-picture",

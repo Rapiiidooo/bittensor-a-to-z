@@ -8,6 +8,8 @@ title: "Chapter 8. Subnet owners"
 
 An owner creates a subnet by paying a **registration cost** in TAO. The cost rises each time someone registers a subnet and then falls back gradually over a few days. The four registrations of 9 to 15 November 2026 each cost about 86 TAO, and the price stood at about 136 TAO on 16 November; in the two weeks before, registrations cost 227 to 253 TAO.[^ts-reg] That TAO is not paid to anyone: it becomes the starting funds of the new subnet's market (Part IV).[^docs-subnets]
 
+The oldest subnets paid on other terms. Before subnets had their own tokens, the TAO was locked, not spent. When those tokens arrived, on 13 February 2025 (Chapter 23), the chain gave each owner their locked TAO back, except 1 TAO that started the subnet's market. Of the 64 subnets that existed that day, 50 still held their place on 21 December 2026, and 49 of them had been refunded this way (subnet 1 had nothing locked): in the end, registering had cost their owners 1 TAO.[^chain-refund]
+
 The owner then writes the subnet's rules, usually as software that miners and validators run: what the task is, how validators test it, and how scores are calculated.
 
 ### The 128-place limit
@@ -69,3 +71,5 @@ A subnet can be financed collectively: a **crowdloan** lets many people contribu
 [^code-parent]: Subtensor version 490, `AutoParentDelegationEnabled` in `lib.rs` (root validators lend their backing to new owners by default); chain storage read 16 November 2026 (four opt-outs).
 
 [^ts-subnets]: Taostats, subnet data (each subnet's settings, emission, token split, registration prices), read 16 November 2026, blocks about 9,520,200 to 9,520,750, with chain storage read the same day.
+
+[^chain-refund]: Chain storage read through archive nodes on 21 December 2026: `SubnetLocked` at block 4,920,350, and each owner's balance at blocks 4,920,350 and 4,920,351 (it rose by exactly the TAO locked on their subnet minus 1 TAO; subnet 1 had nothing locked); `NetworkRegisteredAt` then and at block 9,770,526 (unchanged for 50 subnets). Subtensor, `migrations/migrate_rao.rs`, https://github.com/RaoFoundation/subtensor/blob/v600/pallets/subtensor/src/migrations/migrate_rao.rs .

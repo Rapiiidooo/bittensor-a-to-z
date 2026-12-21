@@ -30,7 +30,7 @@ Validators also keep a commission, called their **take**, on what their stakers 
 
 ### Two problems validators create
 
-- **Lazy copying.** A validator could skip the expensive work of testing miners and simply copy the scores that others send, which are public. Many subnets therefore use **commit-reveal**: validators submit their scores in a hidden form, and the scores are revealed only after a delay, by which time copying them is stale. In November 2026, 93 subnets had it switched on.[^ts-subnets]
+- **Lazy copying.** A validator could skip the expensive work of testing miners and simply copy the scores that others send, which are public. Many subnets therefore use **commit-reveal**: validators submit their scores in a hidden form, and the scores are revealed only after a delay, by which time copying them is stale. In November 2026, 93 subnets had it switched on.[^ts-subnets] Validators' pay pushes in the same direction. Each validator builds up **bonds**, a running record of the miners it backed, and backing a good miner before the others do earns more (Chapter 21).[^docs-validating] A copier, always a step behind, misses that.
 - **Concentration.** Because influence follows stake, a few validators with large stake can dominate a subnet's judgement. This is especially true when a subnet is new, as Chapter 8 explains.
 
 ### In practice
@@ -47,8 +47,10 @@ Validation costs vary enormously. On some subnets a validator only needs an ordi
 - Validator **permits** go to the slot holders with the most **stake**, typically the top 64 per subnet.
 - Influence is proportional to stake, and scores more generous than what the majority (by stake) agrees are trimmed.
 - Validators and their stakers share a large slice of each subnet's new tokens; validators keep a **take** of 0–18% on their stakers' earnings.
-- **Commit-reveal** makes copied scores out of date; copying can still pay where rankings rarely change, and concentration of stake remains a risk.
+- **Commit-reveal** makes copied scores out of date, and **bonds** reward validators who find good miners first; copying can still pay where rankings rarely change, and concentration of stake remains a risk.
 
 [^ts-subnets]: Taostats, subnet data (each subnet's settings, emission, token split, registration prices), read 16 November 2026, blocks about 9,520,200 to 9,520,750, with chain storage read the same day.
 
 [^ts-net]: Taostats, network statistics and parameters (supply, emission per block, staking totals, TAO price, network settings), read 16 November 2026, blocks 9,520,195 to 9,520,258. https://taostats.io
+
+[^docs-validating]: Bittensor documentation, "Validating" guide (https://www.bittensor.com/docs/guides/validating); Learn Bittensor, "Weight copying in Bittensor" (https://guides.learnbittensor.org/learn/weight-copying-in-bittensor).

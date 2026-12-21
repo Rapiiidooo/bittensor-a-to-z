@@ -2,7 +2,7 @@
 title: "Chapter 2. The idea in one picture"
 ---
 
-**What you will learn:** what a subnet is, the five words you need for the rest of Part I (subnet, miner, validator, owner and token), and why competition sits at every level of Bittensor.
+**What you will learn:** what a subnet is, the six words you need for the rest of Part I (subnet, miner, validator, owner, staker and token), and why competition sits at every level of Bittensor.
 
 ### A network made of subnets
 
@@ -31,6 +31,8 @@ Inside every subnet, three kinds of participant play three different roles.
 | **Validator** | Tests the miners' work and scores each miner | To be paid for honest, accurate scoring |
 | **Owner** | Created the subnet and wrote its rules: what the task is and how it is scored | A competition that attracts good miners and that people value |
 
+A fourth group stands around these three: the **stakers**. They buy the subnet's token and place it behind a validator they trust. They do none of the subnet's work, but their backing gives validators their influence, and their buying and selling moves the token's price (Chapter 7).
+
 The names can mislead. A Bittensor *miner* is paid for work, like a Bitcoin miner, but the work is different: a Bitcoin miner spends electricity solving puzzles whose only use is to keep Bitcoin's shared record secure (Chapter 4), while a Bittensor miner does whatever useful job its subnet asks for. And a *validator* is not a passive checker: it is an active examiner that sends tasks, collects answers and decides scores.
 
 ### Competition at every level
@@ -43,7 +45,7 @@ Competition is the idea that holds Bittensor together, and it works at two level
 
 ### Who pays them?
 
-Both levels of competition raise the questions every labour market has to answer: who pays the participants, how often, and who decides what their work is worth? In Bittensor there is no employer and no client in the middle. The answer has two parts: a currency that the network creates itself, and a public rule for sharing it out.
+Both levels of competition raise the questions every labour market has to answer: who pays the participants, how often, and who decides what their work is worth? In Bittensor there is no employer and no client in the middle. The answer has two parts: a currency that the network creates itself, and a public rule for sharing it out. What the pay is worth then depends mostly on stakers, the main buyers of most subnets' tokens (Chapter 17).
 
 ### The token: TAO
 
@@ -106,7 +108,7 @@ Each of those properties has a weakness, which later parts examine.
 ### Summary
 
 - Bittensor is a network made of **subnets**: 128 separate competitions in November 2026, each about one kind of task, open to anyone, and scored and paid around the clock.
-- **Miners** do the work, **validators** score it, and **owners** write the rules.
+- **Miners** do the work, **validators** score it, and **owners** write the rules. **Stakers** back the validators and buy the subnet's token.
 - **TAO** is Bittensor's currency. New TAO is created every 12 seconds, with a hard cap of 21 million, and is used as prize money.
 - Pay comes in two steps: new TAO is shared between subnets according to the price of each subnet's token and goes into that subnet's market; each subnet then pays its participants in its own token, so a participant's pay is the tokens earned times their price.
 - Competition works at both levels: subnets compete with each other for new TAO, and participants inside each subnet compete for its new tokens, called alpha.
