@@ -31,10 +31,10 @@ Stakers can also stake TAO on a special subnet, called **root**, without choosin
 
 Staking is a bet that a token will hold or gain its value. Since December 2026, traders can also put up a deposit and make two riskier bets on the chain itself.[^code-lending]
 
-- **A short** is a bet that the price will fall. The chain creates new tokens of the subnet and sells them for the trader, who must buy the same number back later. If the price has fallen, the trader keeps the difference; if it has risen, the loss comes out of the deposit.
-- **A buying long** is a bigger bet that the price will rise. The trader locks subnet tokens as the deposit and borrows TAO from the subnet's market to buy more of them.
+- **A short** is a bet that the price will fall. The chain takes tokens out of the subnet's pool, with the matching TAO, and sells the tokens for the trader. The trader must buy the same number back later, and the chain returns them and the TAO to the pool. If the price has fallen, the trader keeps the difference, less interest and fees; if it has risen, the loss comes out of the deposit.
+- **A buying long** is a bet, with borrowed money, that the price will rise. The trader locks subnet tokens as the deposit and borrows TAO from the subnet's market to buy more of them.
 
-Both charge interest, both must end within a set time (a year at most, on 21 December 2026), and both can cost the trader the whole deposit. Neither backs a validator. On 21 December 2026, 106 such positions were open.[^code-lending]
+Both charge interest, both must end within a set time (a year at most, on 21 December 2026), and both can cost the trader the whole deposit. Subnet tokens locked in a buying long stop backing a validator. On 21 December 2026, 106 such positions were open.[^code-lending]
 
 ### Why stakers matter to everyone else
 
@@ -64,4 +64,4 @@ On 16 November 2026, 7.48 million TAO were staked across Bittensor: 5.52 million
 
 [^ts-net]: Taostats, network statistics and parameters (supply, emission per block, staking totals, TAO price, network settings), read 16 November 2026, blocks 9,520,195 to 9,520,258. https://taostats.io
 
-[^code-lending]: Bittensor release notes, version 503 (the lending module: shorts, loans of TAO, and buying longs, each with its own switch), https://www.bittensor.com/releases/v503-upgrade ; documentation, "open-short" (https://www.bittensor.com/docs/tx/open-short) and "open-buy-long" (https://www.bittensor.com/docs/tx/open-buy-long); chain, version 506 live on 15 December 2026 from block 9,729,425, and storage of the `Lending` module: shorts on by block 9,729,834 the same day; shorts and buying longs on, loans of TAO off, 106 open positions and a longest duration of 2,628,000 blocks, read 21 December 2026, blocks 9,770,526 and 9,770,571.
+[^code-lending]: Bittensor release notes, version 503 (the lending module: shorts, loans of TAO, and buying longs, each with its own switch), https://www.bittensor.com/releases/v503-upgrade ; version 503 never ran on the chain, which went from 502 to 506; code: subtensor version 506, `pallets/lending/src/lib.rs` (the three switches) and `types.rs` (`ShortKind`: shorts take tokens from the pool unless root chooses minting; `Lending.ShortFunding` was `Lift` on 21 December), https://github.com/RaoFoundation/subtensor/tree/v506/pallets/lending ; documentation, "open-short" (https://www.bittensor.com/docs/tx/open-short) and "open-buy-long" (https://www.bittensor.com/docs/tx/open-buy-long); chain, version 506 live on 15 December 2026 from block 9,729,425, and storage of the `Lending` module: shorts on by block 9,729,834 the same day; shorts and buying longs on, loans of TAO off, 106 open positions and a longest duration of 2,628,000 blocks (the documentation gives 7 days, the code's default of 50,400 blocks; root raised it on 18 December, block 9,751,856), read 21 December 2026, blocks 9,770,526 and 9,770,571.

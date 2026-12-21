@@ -42,6 +42,6 @@ All figures as of 16–18 November 2026 unless stated. They change; check them b
 | Gamma, first week | about $45,600 charged, $43,223 of it in one payment | 18 |
 | Subnets withholding all miners' pay | 25 | 15, 26 |
 | Subnet status (census, 18 November) | 59 active, 31 pivoting, 14 new, 13 dormant, 11 shells | 19, 24 |
-| Live software version | 490 on 16 November 2026 (491 the next day; 502 by 10 December; 600 on 21 December) | 11 |
+| Live software version | 490 on 16 November 2026 (491 the next day; 502 by 10 December; 506 on 15 December; 600 from 18 December) | 11 |
 
 [^ts-limit]: Chain storage `SubtensorModule.SubnetLimit` = 160, read through the Taostats RPC on 11 December 2026; Taostats subnet registrations (`/v1/subnets/registrations`), read 11 December 2026: subnets 129 to 136 registered from 26 November to 9 December 2026.
