@@ -10,7 +10,9 @@ The people who made this book better. Being listed here means someone improved t
 
 ### Community contributors
 
-The open review began in December 2026. This list starts with the first accepted change, and the first name could be yours: [Contribute to this book](contribute.md) explains how.
+The open review began in December 2026. The next name could be yours: [Contribute to this book](contribute.md) explains how.
+
+- **Rapido** ([@Rapido_ai](https://x.com/Rapido_ai)): reviewed the book before its launch and corrected keys, fees, slots and lending, with Claude.
 
 To be listed, add one line here in the same pull request as your change: the name or pseudonym you want shown, what you improved and, if you like, the AI that helped you. For example:
 

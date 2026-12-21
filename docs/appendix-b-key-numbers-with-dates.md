@@ -34,7 +34,7 @@ All figures as of 16–18 November 2026 unless stated. They change; check them b
 | Validator take | 0–18% | 6 |
 | Round length | 360 blocks (about 72 minutes) on 124 subnets | 21 |
 | Commit-reveal | on in 93 subnets | 21 |
-| Coldkey swap delay | 5 days (36,000 blocks) | 4 |
+| Coldkey swap delay | 5 days (36,000 blocks); none since 10 December 2026 | 4 |
 | Subnets with paying customers | 23, according to Const (September 2026) | 10 |
 | Self-reported company revenue | about $53.6 million a year for 7 subnets (Lium $35.5 million) | 10, 18 |
 | Buybacks by teams | about $26.0 million a year across 16 subnets | 18 |
