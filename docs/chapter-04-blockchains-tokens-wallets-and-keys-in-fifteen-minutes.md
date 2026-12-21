@@ -80,7 +80,7 @@ And without your key, nobody can sign anything on your behalf.
 
 Most actions on the chain carry a small fee. Two details are worth knowing now.
 
-- **Ordinary transaction fees are destroyed,** not paid to block producers. In November 2026 they were recycled, that is, returned to the pool of tokens yet to be created;[^docs-fees] since an upgrade in December 2026 they are burned, that is, gone for good (Chapter 12).
+- **Ordinary transaction fees leave circulation;** they are not paid to block producers. In November 2026 they were recycled, that is, returned to the pool of tokens yet to be created;[^docs-fees] since an upgrade on 16 December 2026 they are burned, that is, gone for good (Chapter 12).[^code-removal]
 - **Buying or selling a subnet's token** costs a small swap fee, about 0.05% of the amount in November 2026.[^docs-pools] Some actions, such as sending scores, carry no fee at all.
 
 ### How people actually use Bittensor
@@ -127,6 +127,8 @@ With the vocabulary of Part II, the book can now introduce everyone who takes pa
 [^ts-subnets]: Taostats, subnet data (each subnet's settings, emission, token split, registration prices), read 16 November 2026, blocks about 9,520,200 to 9,520,750, with chain storage read the same day.
 
 [^docs-fees]: Bittensor documentation, "Transactions" (https://www.bittensor.com/docs/concepts/transactions) (fees are recycled).
+
+[^code-removal]: Subtensor version 600, `pallets/subtensor/src/coinbase/tao.rs`, `note_tao_removal` (one switch decides whether TAO taken out of circulation is burned or recycled), https://github.com/RaoFoundation/subtensor/blob/v600/pallets/subtensor/src/coinbase/tao.rs ; chain storage `RemovalMode` (set to burn) and `TotalTaoRecycled` (zero), read 21 December 2026, block 9,770,571. The switch arrived in version 508 (`migrations/migrate_tao_removal_accounting.rs`, https://github.com/RaoFoundation/subtensor/blob/v508/pallets/subtensor/src/migrations/migrate_tao_removal_accounting.rs), live on the chain from block 9,737,440 (16 December 2026). The documentation still says that these fees are recycled; the code decides.
 
 [^docs-pools]: Bittensor documentation, "Money" (https://www.bittensor.com/docs/concepts/money), "Staking pools" (https://www.bittensor.com/docs/concepts/staking-pools) and "Advanced" (https://www.bittensor.com/docs/concepts/advanced); the 0.05% fee was confirmed by simulating a swap on the chain on 17 November 2026.
 

@@ -25,7 +25,7 @@ By 16 November 2026 about 11.73 million TAO had been issued,[^ts-net] so the fir
 Two words describe tokens that leave circulation, and they mean different things.
 
 - **Recycled** tokens are subtracted from the total issued, and will be created again later. In November 2026 ordinary transaction fees were recycled.[^docs-fees] Recycling TAO therefore pushes the next halving slightly later. When a miner registers, it is the subnet's own tokens that are recycled: the TAO paid buys them from the subnet's market and stays there (Chapter 5).[^code-registration]
-- **Burned** tokens are destroyed for good. They still count as issued, but nobody can ever use them. Since an upgrade in December 2026, ordinary transaction fees are burned.[^code-removal]
+- **Burned** tokens are destroyed for good. They still count as issued, but nobody can ever use them. Since an upgrade on 16 December 2026, ordinary transaction fees are burned.[^code-removal]
 
 The difference matters when you read statistics. A subnet that "recycles" its fees is not removing tokens permanently; one that "burns" tokens is.
 
@@ -62,4 +62,4 @@ On 16 November 2026, one TAO was worth $189.67, down 29% over the previous 30 da
 
 [^code-registration]: Subtensor version 490, `pallets/subtensor/src/subnets/collateral.rs`, `pay_registration`, and version 600, `pay_registration_with_result` (the fee buys the subnet's tokens from its pool, and the tokens bought are taken off the subnet's issued total, except the part held as a deposit), https://github.com/RaoFoundation/subtensor/blob/v600/pallets/subtensor/src/subnets/collateral.rs . Read 21 December 2026. The documentation says that the TAO itself is recycled; the code decides.
 
-[^code-removal]: Subtensor version 600, `pallets/subtensor/src/coinbase/tao.rs`, `note_tao_removal` (one switch decides whether TAO taken out of circulation is burned or recycled), https://github.com/RaoFoundation/subtensor/blob/v600/pallets/subtensor/src/coinbase/tao.rs ; chain storage `RemovalMode` (set to burn) and `TotalTaoRecycled` (zero), read 21 December 2026, block 9,770,571. The documentation still says that these fees are recycled; the code decides.
+[^code-removal]: Subtensor version 600, `pallets/subtensor/src/coinbase/tao.rs`, `note_tao_removal` (one switch decides whether TAO taken out of circulation is burned or recycled), https://github.com/RaoFoundation/subtensor/blob/v600/pallets/subtensor/src/coinbase/tao.rs ; chain storage `RemovalMode` (set to burn) and `TotalTaoRecycled` (zero), read 21 December 2026, block 9,770,571. The switch arrived in version 508 (`migrations/migrate_tao_removal_accounting.rs`, https://github.com/RaoFoundation/subtensor/blob/v508/pallets/subtensor/src/migrations/migrate_tao_removal_accounting.rs), live on the chain from block 9,737,440 (16 December 2026). The documentation still says that these fees are recycled; the code decides.
